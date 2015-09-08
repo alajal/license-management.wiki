@@ -1,1 +1,1 @@
-Why the system will be built and for whom it is useful
+Company gives out licenses of their produced software and needs more automated system to handle the license management.
