@@ -13,4 +13,4 @@ Communication means:
 Work process:
 
 
-Scope: See Issue tracker
+Scope: See "Issues"
