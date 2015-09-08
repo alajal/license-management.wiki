@@ -11,6 +11,7 @@ Communication means:
 * Email
 
 Work process:
-
+* Self-host
+*
 
 Scope: See "Issues"
