@@ -18,6 +18,7 @@ Scope:
 * See "Issues"
 
 Tools for developing:
+* Maven
 * Jetty
 * MySQL
 * Jersey [https://jersey.java.net/] + Dropwizard [http://www.dropwizard.io/]
