@@ -1,3 +1,6 @@
-* seven measurable non-functional requirements
+### Seven measurable non-functional requirements for usability and performance. 
+* päringutele vastuste saamtmise kiirus
+* 
+
 
 * Technologies
