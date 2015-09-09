@@ -14,4 +14,11 @@ Work process:
 * Self-host
 *
 
-Scope: See "Issues"
+Scope: 
+* See "Issues"
+
+Tools for developing:
+* Jetty
+* MySQL
+* Jersey [https://jersey.java.net/] + Dropwizard [http://www.dropwizard.io/]
+* 
