@@ -20,6 +20,6 @@ Scope:
 Tools for developing:
 * Maven
 * Jetty
-* MySQL
+* Postgre
 * Jersey [https://jersey.java.net/] + Dropwizard [http://www.dropwizard.io/]
 * 
