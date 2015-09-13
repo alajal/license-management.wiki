@@ -23,3 +23,6 @@ Tools for developing:
 * Postgre
 * Jersey [https://jersey.java.net/] + Dropwizard [http://www.dropwizard.io/]
 * 
+
+Issue tracker:
+https://trello.com/b/6bJpfgEe/licenese-management
