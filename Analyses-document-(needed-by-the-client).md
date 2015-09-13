@@ -4,5 +4,5 @@
 4. conceptual datamodel - kontseptuaalne andmemudel (UML klassiskeem) - mida infosüsteem salvestab
 5. license lifecycle - litsentsi olekumasin (UML olekuskeem) - kuidas litsentsi olek muutub infosüsteemis ja milliste tegevuste peale
 6. architekture model - arhitektuur (UML evitusskeem) - millised on komponendid ja kus neid juurutatakse
-7. non-functional requirements - mittefunktsionaalsed mõõdetavad nõuded vt. 
+7. [non-functional requirements - mittefunktsionaalsed mõõdetavad nõuded](https://github.com/alajal/license-management/wiki/Non-functional-requirements) 
 8. UI - kasutajaliidese kavand
