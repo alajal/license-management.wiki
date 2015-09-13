@@ -1,5 +1,5 @@
 1. actors - osapooled
-2. process model - protsessimudel (UML tegevusskeem või BPMN) - kes mida teeb ja millise signaali peale
+2. [process model - protsessimudel (UML tegevusskeem või BPMN)](https://drive.google.com/open?id=0B2xcg67X1hjnTVhGOGhVcGhCOFk) 
 3. use cases - kasutusjuhtumid (UML kasutusjuhtumi skeem, vähemalt peamised) - mis tegevusi kasutaja infosüsteemiga teeb
 4. conceptual datamodel - kontseptuaalne andmemudel (UML klassiskeem) - mida infosüsteem salvestab
 5. license lifecycle - litsentsi olekumasin (UML olekuskeem) - kuidas litsentsi olek muutub infosüsteemis ja milliste tegevuste peale
