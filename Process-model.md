@@ -1,1 +1,1 @@
-![Process model](https://drive.google.com/open?id=0B2xcg67X1hjnTVhGOGhVcGhCOFk)
+[Process model](https://drive.google.com/open?id=0B2xcg67X1hjnTVhGOGhVcGhCOFk)
