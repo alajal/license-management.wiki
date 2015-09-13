@@ -1,0 +1,8 @@
+1. actors - osapooled
+2. process model - protsessimudel (UML tegevusskeem või BPMN) - kes mida teeb ja millise signaali peale
+3. use cases - kasutusjuhtumid (UML kasutusjuhtumi skeem, vähemalt peamised) - mis tegevusi kasutaja infosüsteemiga teeb
+4. conceptual datamodel - kontseptuaalne andmemudel (UML klassiskeem) - mida infosüsteem salvestab
+5. license lifecycle - litsentsi olekumasin (UML olekuskeem) - kuidas litsentsi olek muutub infosüsteemis ja milliste tegevuste peale
+6. architekture model - arhitektuur (UML evitusskeem) - millised on komponendid ja kus neid juurutatakse
+7. non-functional requirements - mittefunktsionaalsed mõõdetavad nõuded vt. 
+8. UI - kasutajaliidese kavand
