@@ -1,11 +1,8 @@
-### Seven measurable non-functional requirements for usability and performance. 
-* päringutele vastuste saamtmise kiirus
-* 
-* Technologies
+### Non-functional requirements for usability and performance. 
 
-1. Päringute kiirus ajas jms
-1. päringute maht süsteemile alla 100 päevas - mitu äriprotsessi saamu peaks päevas ära tegema
-2. Juurutus tehaks e kliendi tarisutus
+* Technologies
+1. Päringute maht süsteemile alla 100 päevas - mitu äriprotsessi sammu peaks päevas ära tegema
+2. Juurutus tehakse kliendi taristus
 3. integreeritakse meili süsteem ja meililink
 4. ldapi kasutamine
 5. samaaegsete kasutajate arv on 10(kõik peab sellega hästi tekkimine)
