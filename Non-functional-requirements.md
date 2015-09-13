@@ -5,7 +5,7 @@
 2. Juurutus tehakse kliendi taristus
 3. integreeritakse meili süsteem ja meililink
 4. ldapi kasutamine
-5. samaaegsete kasutajate arv on 10(kõik peab sellega hästi tekkimine)
+5. samaaegsete kasutajate arv on 10
 6. andmebaasi kasvamine - uute kirjete arv jääb alla 10 000
 7. kasutajaliides on veebiserveri põhine - toetatud  brauserid on edge, safari, chrome, mozilla, ie, opera
 8. responsive
