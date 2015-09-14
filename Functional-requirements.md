@@ -6,3 +6,9 @@ Client company gives out licenses of their produced software and needs more auto
 2. The system reminds the licensing manager in time when a license is expiring.
 3. The release engineer can efficiently register code deliveries when they are done.
 4. The release engineer can easily notify users of versions that need to be updated of the updates.
+5. License manager can add data about applicant to the system.
+6. Added data about applicant will be saved to the system's database.
+7. License manager can ask the information about all the applicants from the system. 
+8. License manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
+9. License manager must be able to get hold of the activities associated with the applicant/license owner.
+10. 
