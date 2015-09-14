@@ -2,8 +2,8 @@
 
 
 Roles in project and responsibilities:
-* Project manager(s) - 
-* System analytic(s) - 
+* Project manager(s) - Anu Lajal (Siiri Saar)
+* System analytic(s) - Siiri Saar, Anu Lajal
 * Developers - Siiri Saar, Jens-Stefan Mikson, Aivar Lobjakas, Anu Lajal
 
 Communication means:
@@ -12,17 +12,12 @@ Communication means:
 
 Work process:
 * Self-host
-*
-
-Scope: 
-* See "Issues"
 
 Tools for developing:
 * Maven
 * Jetty
 * Postgre
-* Jersey [https://jersey.java.net/] + Dropwizard [http://www.dropwizard.io/]
-* 
+* Angular
 
 Issue tracker:
 https://trello.com/b/6bJpfgEe/licenese-management
