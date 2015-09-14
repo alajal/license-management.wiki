@@ -1,7 +1,7 @@
 ### Introduction
 Client company gives out licenses of their produced software and needs more automated system to handle the license management. The company needs to keep an eye on the license life cycle. The system should remember what kind of software is delivered to the customer (along with the licenses). The system is to be used internally by the client. The user experience must be most efficient for the release engineer and the licensing manager. 
 
-### Requirements - põhjus, miks me seda ülesannet üldse teeme
+### Requirements
 1. The licensing manager is willing to use the system continuously to negotiate and grant licenses. E.g. e-mail templates and so on.
 2. The system reminds the licensing manager in time when a license is expiring.
 3. The release engineer can efficiently register code deliveries when they are done.
@@ -14,5 +14,11 @@ Client company gives out licenses of their produced software and needs more auto
 10. License manager and release engineer can access to the system with full rights.
 11. License manager must be able to use the template of license agreement draft.
 12. The system is able to generate agreement draft based on the valid information about applicant and send it to the email of applicant.
-13. License manager must be able to add and save information about the license agreement.
-14. 
+13. License manager must be able to add and save information about appropriate license agreement.
+14. License manager must be able to change the state of license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
+15. License manager must be able to get information about licenses and the owners through inquiry by license state, license owner or license number/name.
+16. The system generates new license agreement offer document/email template for the license owner and sends the document/template to the email of license manager.
+17. The system shows to release engineer license owners who need licensed software delivered.
+18. Release engineer must be able to query about license owners who have updated and not updated software.
+19. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
+20. The system must be able to receive client's question about software and display the questions to the release engineer and license manager. 
