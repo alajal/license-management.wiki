@@ -10,5 +10,9 @@ Client company gives out licenses of their produced software and needs more auto
 6. Added data about applicant will be saved to the system's database.
 7. License manager can ask the information about all the applicants from the system. 
 8. License manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
-9. License manager must be able to get hold of the activities associated with the applicant/license owner.
-10. 
+9. License manager must be able to get hold of the activities associated (history) with the applicant/license owner.
+10. License manager and release engineer can access to the system with full rights.
+11. License manager must be able to use the template of license agreement draft.
+12. The system is able to generate agreement draft based on the valid information about applicant and send it to the email of applicant.
+13. License manager must be able to add and save information about the license agreement.
+14. 
