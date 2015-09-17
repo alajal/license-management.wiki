@@ -1,6 +1,5 @@
 ### Non-functional requirements for usability and performance. 
 
-* Technologies
 1. Päringute(litsentside, kasutajate jms info pärimine) maht süsteemile alla 100 päevas - Serveri koormus üsna väike
 2. Juurutus tehakse kliendi taristus - Andmed on kohalikus veebiserveris ning väljaspoolt saab ligi VPN-ga.
 3. Integreeritakse meiliserver meilide hoiustamiseks ning meiliteenuste kasutamiseks.
