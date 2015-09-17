@@ -1,12 +1,12 @@
 ### Non-functional requirements for usability and performance. 
 
-1. Päringute(litsentside, kasutajate jms info pärimine) maht süsteemile alla 100 päevas - Serveri koormus üsna väike
+1. Päringute(litsentside, kasutajate jms info pärimine) maht süsteemile alla 100 päringu päevas - serveri koormus üsna väike
 2. Juurutus tehakse kliendi taristus - Andmed on kohalikus veebiserveris ning väljaspoolt saab ligi VPN-ga.
 3. Integreeritakse meiliserver meilide hoiustamiseks ning meiliteenuste kasutamiseks.
 4. Ldapi kasutamine - Näiteks sisselogimine akadeemilise asutuse kasutajaga.
 5. Samaaegsete kasutajate arv on maksimaalselt 10
-6. andmebaasi kasvamine - uute kirjete arv jääb alla 10 000
-7. kasutajaliides on veebiserveri põhine - toetatud  brauserid on edge, safari, chrome, mozilla, ie, opera
+6. Andmebaasi kasvamine - uute kirjete arv jääb alla 10 000 kirje aastas. 
+7. Kasutajaliides on veebiserveri põhine - toetatud  brauserid on edge, safari, chrome, mozilla, ie, opera
 8. Responsive kujundus - Akna suuruse muutumisel muutub vastavalt ka elementide suurus ja asukoht lehel ilma segadust tekitamata.
 9. Kasutajasisendid tuleb valideerida - Lihtne login süsteem. Vastavalt vajadusele lisada ka kasutajatele erinevate õigustega rollid.
 
