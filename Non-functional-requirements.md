@@ -9,4 +9,4 @@
 7. Kasutajaliides on veebiserveri põhine; toetatud  brauserid on Edge, Safari, Chrome, Mozilla, IE, Opera
 8. Responsive kujundus: akna suuruse muutumisel muutub vastavalt ka elementide suurus ja asukoht lehel.
 9. Kasutajasisendit tuleb valideerida. Lihtne login süsteem. Vastavalt vajadusele lisada ka kasutajatele erinevate õigustega rollid.
-10. Kaitse kümne enamlevinud OWASP nimekirjas nimetatud ründe vastu. Loome süsteemi, mis on turvaline OWASP top 10 ründe suhtes. Seda võimaldavad kasutatavad library'd ja funktsioonid.
+10. Kaitse kümne enamlevinud OWASP nimekirjas nimetatud ründe vastu. Loome süsteemi, mis on turvaline OWASP top 10 ründe suhtes (https://www.owasp.org/index.php/Top_10_2013-Top_10). Seda võimaldavad kasutatavad library'd ja funktsioonid.
