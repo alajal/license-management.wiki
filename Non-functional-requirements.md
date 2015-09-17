@@ -1,14 +1,14 @@
 ### Non-functional requirements for usability and performance. 
 
 * Technologies
-1. Päringute maht süsteemile alla 100 päevas - mitu äriprotsessi sammu peaks päevas ära tegema
-2. Juurutus tehakse kliendi taristus
-3. integreeritakse meili süsteem ja meililink
-4. ldapi kasutamine
-5. samaaegsete kasutajate arv on 10
+1. Päringute(litsentside, kasutajate jms info pärimine) maht süsteemile alla 100 päevas - Serveri koormus üsna väike
+2. Juurutus tehakse kliendi taristus - Andmed on kohalikus veebiserveris ning väljaspoolt saab ligi VPN-ga.
+3. Integreeritakse meiliserver meilide hoiustamiseks ning meiliteenuste kasutamiseks.
+4. Ldapi kasutamine - Näiteks sisselogimine akadeemilise asutuse kasutajaga.
+5. Samaaegsete kasutajate arv on maksimaalselt 10
 6. andmebaasi kasvamine - uute kirjete arv jääb alla 10 000
 7. kasutajaliides on veebiserveri põhine - toetatud  brauserid on edge, safari, chrome, mozilla, ie, opera
-8. responsive
-9. kasutajasisendid tuleb valideerida
+8. Responsive kujundus - Akna suuruse muutumisel muutub vastavalt ka elementide suurus ja asukoht lehel ilma segadust tekitamata.
+9. Kasutajasisendid tuleb valideerida - Lihtne login süsteem. Vastavalt vajadusele lisada ka kasutajatele erinevate õigustega rollid.
 
-owasp- top 10 ründed
+owasp- Top 10 ründed. Loome süsteemi, mis on turvaline top 10 ründe suhtes. Seda võimaldavad enamjaolt kasutatavad librad ja funktsioonid.
