@@ -1,5 +1,5 @@
 
-# ## Iteration 1
+## Iteration 1
 * [Project plan](https://github.com/alajal/license-management/wiki/Project-plan)
 
 * [Functional requirements](https://github.com/alajal/license-management/wiki/Functional-requirements)
