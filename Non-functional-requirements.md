@@ -9,4 +9,4 @@
 7. Kasutajaliides on veebiserveri põhine; web application supports the following web browsers: Edge, Safari, Chrome, Mozilla, IE, Opera,
 8. Responsive design: the size of elements and their location on page responds to the changes in the window size.
 9. User input is validated. Simple login system. Users can be assigned to roles with different rights. 
-10. The system is protected against the 10 most common attacks named in the OWASP list.(https://www.owasp.org/index.php/Top_10_2013-Top_10). 
+10. The system is protected against the 10 most common attacks named in the OWASP list (https://www.owasp.org/index.php/Top_10_2013-Top_10). 
