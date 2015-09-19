@@ -11,7 +11,8 @@ Our main communication means within the team is a Skype group where we address a
 Most of the meetings with the client took place in the first two weeks into the project in the client's office in Tartu. We have also established a separate Skype group with the client. Meeting confirmations and the exchange of documents with the client happens via email. 
 
 ## Work process
-To ensure that we have a common understanding of the system-to-be-built, the  client has asked us to produce  the following documents based on our three client meetings: process schema, license state machine, class schema, deployment schema. Client reviewed these documents twice and gave us feedback about them. Client also provided us with extracts from the wiki tables in use until this moment and the company's styleguide to take into consideration when designing the user interface.    
+To ensure that we have a common understanding of the system-to-be-built, the  client has asked us to produce  the following documents based on our three client meetings: process schema, license state machine, class schema, deployment schema. Client reviewed these documents twice and gave us feedback about them. Client also provided us with extracts from the wiki tables currently in use and the company's styleguide to take into consideration when designing the user interface.    
+In order to determine that the customer accepts our solution 
 
 Tools for developing:
 * Maven
