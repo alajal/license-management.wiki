@@ -16,7 +16,7 @@ Work process:
 Tools for developing:
 * Maven
 * Jetty
-* Postgre
+* Postgres
 * Angular
 
 Issue tracker:
