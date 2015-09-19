@@ -1,4 +1,4 @@
-### Project plan
+# Project plan
 
 ## Roles in project and responsibilities
 * Project manager(s) - Anu Lajal, (Siiri Saar)
