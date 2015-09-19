@@ -1,14 +1,14 @@
 ### Project plan
 
-
-Roles in project and responsibilities:
+## Roles in project and responsibilities
 * Project manager(s) - Anu Lajal (Siiri Saar)
 * System analytic(s) - Siiri Saar, Anu Lajal
 * Developers - Siiri Saar, Jens-Stefan Mikson, Aivar Lobjakas, Anu Lajal
 
-Communication means:
-* Skype
-* Email
+## Communication means
+Our main communication means within the team is a Skype group where we address any of the current issues and doubts team members may have. We also plan to get together at least once a week in the library or at one of the team member's place, especially in the early stage of the project.
+Most of the meetings with the client took place in the first two weeks into the project in the client's office in Tartu. We have also established a separate Skype group with the client. Meeting confirmations and the exchange of documents with the client happens via email. 
+
 
 Work process:
 * Self-host
