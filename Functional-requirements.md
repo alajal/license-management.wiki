@@ -1,7 +1,7 @@
 ### Introduction
-Client's company gives out licenses of their produced software and needs a more automated system to handle  license management. The company needs to keep an eye on license life cycle. The system should remember what kind of software is delivered to the customer (along with the licenses). The system is to be used internally by the client. User experience must be efficient for two of its main users - the release engineer and the licensing manager. Licensing manager is the person who communicates with the representatives of academic institutions and companies who are applying for a license and negotiates license agreements with them. Once a license agreement is signed, it is the responsibility of the release engineer to deliver the software and also the future updates.  
+Client's company gives out licenses of their produced software and needs a more automated system to handle  license management. The company needs to keep an eye on license life cycle. The system should store information about the license state, license events (history), license contact persons, authorized users of the license, product and release information of the license. The system is to be used internally by the client. User experience must be efficient for two of its main users - the release engineer and the licensing manager. Licensing manager is the person who communicates with the representatives of academic institutions and companies who are applying for a license and negotiates license agreements with them. Once a license agreement is signed, it is the responsibility of the release engineer to deliver the software and also the future updates.  
 
-### Requirements
+### Functional Requirements
 1. The licensing manager is willing to use the system continuously to negotiate and grant licenses.
 2. The licensing manager and release engineer can log in to the system with their company credentials. 
 3. Licensing manager can add data about applicant to the system.
@@ -29,5 +29,7 @@ Client's company gives out licenses of their produced software and needs a more 
 15. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
 18. Release engineer must be able to query about license owners who have updated and not updated software.
 19. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
-20. The system must be able to receive clients' question about software and display the questions to the release engineer and license manager (nice-to-have).
-21. The system must support the delivery of releases through file-sharing functionality (nice-to-have). 
+
+###Nice-to-have Functional Requirements
+21. Support management. The system is able to receive clients' questions about software installation and display the questions to the release engineer and licensing manager. Licensing manager and release engineer are able to respond to the questions. Questions-reply tread is displayed in the system. 
+21. The system supports the delivery of releases via Dropbox-like file-sharing subsystem. 
