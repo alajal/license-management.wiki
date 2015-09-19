@@ -19,7 +19,6 @@ Client's company gives out licenses of their produced software and needs a more 
 17. The system shows to release engineer license owners who need licensed software delivered based on transition from the Waiting for Signature to Active state.
 15. The system reminds the licensing manager in time of expiring licenses.
 16. The system generates new license agreement offer based on a template and sends this offer to the email of license manager. License manager must be able to change the template-based renewal offer. 
-3. Release engineer can efficiently register code deliveries when they are done.
 4. Release engineer can easily notify users of versions that need to be updated.
 7. Licensing manager can ask the information about all the applications from the system. 
 8. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
