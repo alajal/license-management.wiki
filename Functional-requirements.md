@@ -32,4 +32,4 @@ Client's company gives out licenses of their produced software and needs a more 
 
 ###Nice-to-have Functional Requirements
 21. Support management. The system is able to receive clients' questions about software installation and display the questions to the release engineer and licensing manager. Licensing manager and release engineer are able to respond to the questions. Questions-reply tread is displayed in the system. 
-21. The system supports the delivery of releases via Dropbox-like file-sharing subsystem. 
+21. The system supports delivery of releases via Dropbox-like file-sharing subsystem. 
