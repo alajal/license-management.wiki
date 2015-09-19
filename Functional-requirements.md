@@ -16,11 +16,13 @@ Client's company gives out licenses of their produced software and needs a more 
 12. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
 13. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
 14. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
+17. The system shows to release engineer license owners who need licensed software delivered based on transition from the Waiting for Signature to Active state.
 15. The system reminds the licensing manager in time of expiring licenses.
+16. The system generates new license agreement offer based on a template and sends this offer to the email of license manager. License manager must be able to change the template-based renewal offer. 
 
 
 3. The release engineer can efficiently register code deliveries when they are done.
-4. The release engineer can easily notify users of versions that need to be updated of the updates.
+4. The release engineer can easily notify users of versions that need to be updated.
 
 7. License manager can ask the information about all the applications from the system. 
 8. License manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
@@ -29,9 +31,10 @@ Client's company gives out licenses of their produced software and needs a more 
 
 13. License manager must be able to add and save information about appropriate license agreement.
 
-15. License manager must be able to get information about licenses and the owners through inquiry by license state, license owner or license number/name.
-16. The system generates new license agreement offer document/email template for the license owner and sends the document/template to the email of license manager.
-17. The system shows to release engineer license owners who need licensed software delivered.
+15. License manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
+
+
 18. Release engineer must be able to query about license owners who have updated and not updated software.
 19. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
-20. The system must be able to receive client's question about software and display the questions to the release engineer and license manager. 
+20. The system must be able to receive clients' question about software and display the questions to the release engineer and license manager (nice-to-have).
+21. The system must support the delivery of releases through file-sharing functionality (nice-to-have9. 
