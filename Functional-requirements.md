@@ -6,17 +6,19 @@ Client's company gives out licenses of their produced software and needs a more 
 2. The licensing manager and release engineer can log in to the system with their company credentials. 
 3. License manager can add data about applicant to the system.
 4. Added data about applicant will be saved to the system's database.
-5. Licensing manager and release engineer can register predefined license events for each license. License events are as follows: ApplicationFormAccepted, ApplicationFormRejected, AgreementDraftSent, AgreementDraftAccepted, AgreementDraftRejected, SignedContractReceived, ReleaseDelivered, RenewalOffered, RenewalAccepted, RenewalRejected. 
-6. Licensing manager can assign one of the predefined states to each license. States are as follows: Negotiated, WaitingForSignature, Active, ExpirationNearing, Terminated, Cancelled. 
-7. Licensing manager and release engineer can query licenses based on their states. 
-8. Licensing manager can add information about the license's contact persons and later query this information.
-9. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
-10. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
-11. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
+5. License manager must be able to use the template of license agreement draft that is based on the license type.
+6. License manager must be able to change information that comes from the license agreement draft template.
+7. After the licensing manager has added the applicant's name and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant from the system.
+8. Licensing manager and release engineer can register predefined license events for each license. License events are as follows: ApplicationFormAccepted, ApplicationFormRejected, AgreementDraftSent, AgreementDraftAccepted, AgreementDraftRejected, SignedContractReceived, ReleaseDelivered, RenewalOffered, RenewalAccepted, RenewalRejected. 
+9. License manager must be able to change the state of the license to Negotiated, Canceled, Waiting for Signature, Active, Expiration Nearing or Terminated.
+10. Licensing manager and release engineer can query licenses based on their states. 
+11. Licensing manager can add information about the license's contact persons and later query this information.
+12. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
+13. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
+14. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
+15. The system reminds the licensing manager in time of expiring licenses.
 
 
-
-2. The system reminds the licensing manager in time of expiring licenses.
 3. The release engineer can efficiently register code deliveries when they are done.
 4. The release engineer can easily notify users of versions that need to be updated of the updates.
 
@@ -24,10 +26,9 @@ Client's company gives out licenses of their produced software and needs a more 
 8. License manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
 9. License manager must be able to get hold of the activities associated (history) with the applicant/license owner.
 10. License manager and release engineer can access to the system with full rights.
-11. License manager must be able to use the template of license agreement draft.
-12. The system is able to generate agreement draft based on the valid information about applicant and send it to the email of applicant.
+
 13. License manager must be able to add and save information about appropriate license agreement.
-14. License manager must be able to change the state of license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
+
 15. License manager must be able to get information about licenses and the owners through inquiry by license state, license owner or license number/name.
 16. The system generates new license agreement offer document/email template for the license owner and sends the document/template to the email of license manager.
 17. The system shows to release engineer license owners who need licensed software delivered.
