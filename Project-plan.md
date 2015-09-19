@@ -16,11 +16,12 @@ In order to determine that the customer accepts our solution, we ask the client'
 The project will be divided into tasks by the project manager. Everyone has a chance to assign himself/herself to a task that interest him/her in Trello, but if no interest is shown within a sensible time frame, it is the project manager who assigns the tasks to have them completed in time.
 We gather feedback mostly via Skype or email as the client is less available for meet-ups in October and November, but we also hope to have an occasional meeting. Task is considered to be DONE, if we have received client's positive feedback on it. Before that, it is in the waiting verification list in Trello. 
 
+## Scope
 Tools for developing:
 * Maven
 * Jetty
 * Postgres
 * Angular
 
-Issue tracker:
+## Issue tracker
 https://trello.com/b/6bJpfgEe/licenese-management
