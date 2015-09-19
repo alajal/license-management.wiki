@@ -1,8 +1,10 @@
 ### Introduction
-Client company gives out licenses of their produced software and needs more automated system to handle the license management. The company needs to keep an eye on the license life cycle. The system should remember what kind of software is delivered to the customer (along with the licenses). The system is to be used internally by the client. The user experience must be most efficient for the release engineer and the licensing manager. 
+Client's company gives out licenses of their produced software and needs a more automated system to handle  license management. The company needs to keep an eye on the license life cycle. The system should remember what kind of software is delivered to the customer (along with the licenses). The system is to be used internally by the client. User experience must be efficient for two of its main users - the release engineer and the licensing manager. Licensing manager is the person who communicates with the representatives of academic institutions and companies who are applying for a license and negotiates license agreements with them. Once a license agreement is signed, it is the responsibility of the release engineer to deliver the software and also the updates that are released.  
 
 ### Requirements
-1. The licensing manager is willing to use the system continuously to negotiate and grant licenses. E.g. e-mail templates and so on.
+1. The licensing manager is willing to use the system continuously to negotiate and grant licenses.
+2. The licensing manager and release engineer can log in to the system with their company credentials. 
+
 2. The system reminds the licensing manager in time when a license is expiring.
 3. The release engineer can efficiently register code deliveries when they are done.
 4. The release engineer can easily notify users of versions that need to be updated of the updates.
