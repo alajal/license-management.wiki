@@ -4,12 +4,22 @@ Client's company gives out licenses of their produced software and needs a more 
 ### Requirements
 1. The licensing manager is willing to use the system continuously to negotiate and grant licenses.
 2. The licensing manager and release engineer can log in to the system with their company credentials. 
+3. License manager can add data about applicant to the system.
+4. Added data about applicant will be saved to the system's database.
+5. Licensing manager and release engineer can register predefined license events for each license. License events are as follows: ApplicationFormAccepted, ApplicationFormRejected, AgreementDraftSent, AgreementDraftAccepted, AgreementDraftRejected, SignedContractReceived, ReleaseDelivered, RenewalOffered, RenewalAccepted, RenewalRejected. 
+6. Licensing manager can assign one of the predefined states to each license. States are as follows: Negotiated, WaitingForSignature, Active, ExpirationNearing, Terminated, Cancelled. 
+7. Licensing manager and release engineer can query licenses based on their states. 
+8. Licensing manager can add information about the license's contact persons and later query this information.
+9. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
+10. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
+11. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
 
-2. The system reminds the licensing manager in time when a license is expiring.
+
+
+2. The system reminds the licensing manager in time of expiring licenses.
 3. The release engineer can efficiently register code deliveries when they are done.
 4. The release engineer can easily notify users of versions that need to be updated of the updates.
-5. License manager can add data about applicant to the system.
-6. Added data about applicant will be saved to the system's database.
+
 7. License manager can ask the information about all the applications from the system. 
 8. License manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
 9. License manager must be able to get hold of the activities associated (history) with the applicant/license owner.
