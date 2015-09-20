@@ -18,6 +18,14 @@ We gather feedback mostly via Skype or email as the client is less available for
 
 ## Scope
 
+The list of known tasks are in https://trello.com/b/6bJpfgEe/licenese-management in To Do column. This list is not complete, some tasks will be added, if client decides to have more functionalities and some functionalities will be turned into smaller tasks during the following iterations. 
+
+Tasks are planned by priorities that client will set. Every person will take the top task from the To do list and will assign it to him/herself. It is very difficult to say the amount of time that every task will take. It can be said that every task will take between 4-10 hours, it depends if the developers have to learn something new in order to  ....
+ Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable.
+
+    At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
+    The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). 
+
 ## Tools for Developing
 * Maven
 * Jetty
