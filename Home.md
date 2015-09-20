@@ -8,5 +8,5 @@
 
 * [Analysis Document ](https://github.com/alajal/license-management/wiki/Analysis-document-%28needed-by-the-client%29)
 
-*[Use Cases](https://github.com/alajal/license-management/wiki/Use-Cases)
+* [Use Cases](https://github.com/alajal/license-management/wiki/Use-Cases)
 
