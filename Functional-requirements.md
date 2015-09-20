@@ -18,15 +18,13 @@ Client's company gives out licenses of their produced software and needs a more 
 14. The system shows to release engineer license owners who need licensed software delivered.
 15. The system reminds the licensing manager in time of expiring licenses.
 16. The system generates new license agreement offer based on a template and sends this offer to the email of license manager. License manager must be able to change the template-based renewal offer. 
-4. Release engineer can easily notify users of versions that need to be updated.
-7. Licensing manager can ask the information about all the applications from the system. 
-8. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
-9. Licensing manager must be able to get hold of the activities associated (history) with the applicant/license owner.
-10. Licensing manager and release engineer can access the system with full rights.
-13. Licensing manager must be able to add and save information about appropriate license agreement.
-15. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
-18. Release engineer must be able to query about license owners who have updated and not updated software.
-19. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
+17. Licensing manager can ask the information about all the applications from the system. 
+18. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
+19. Licensing manager must be able to get hold of the activities associated (history) with the applicant/license owner.
+20. Licensing manager must be able to add information about license agreement.
+21. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
+22. Release engineer must be able to query about license owners who have updated and not updated software.
+23. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
 
 ###Nice-to-have Functional Requirements
 21. Support management. The system is able to receive clients' questions about software installation and display the questions to the release engineer and licensing manager. Licensing manager and release engineer are able to respond to the questions. Questions-reply tread is displayed in the system. 
