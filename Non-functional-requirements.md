@@ -1,5 +1,5 @@
-### Non-Functional Requirements for Usability and Performance. 
-
+### Non-Functional Requirements for Usability and Performance - how the system will do so what it must do
+1. The licensing manager is willing to use the system continuously to negotiate and grant licenses. The user interface of the license management system must be usable without any documented instructions - user must understand how to move between different tabs, save or change and open/close templates, drafts and any other documents. Licensing manager must be able to create new license and new contact (applicant) with less than 5 minutes.
 1. Number of queries doesn't exceed 100 queries per day.
 2. Application is deployed in the client's infrastructure. Data is in the local webserver.
 3. For storing emails and for using an email service, a mail server is integrated in the system.
