@@ -12,10 +12,10 @@ Client's company gives out licenses of their produced software and needs a more 
 8. Licensing manager must be able to change the state of the license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
 9. Licensing manager and release engineer can query licenses based on their states. 
 10. Licensing manager can add information about the license's contact persons and later query this information.
-12. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
-13. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
-14. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
-17. The system shows to release engineer license owners who need licensed software delivered based on transition from the Waiting for Signature to Active state.
+11. Licensing manager can add information about the users who are allowed to use the license and later query the licensed users. 
+12. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
+13. Licensing manager and release engineer can create new release entries and attach them to products. 
+14. The system shows to release engineer license owners who need licensed software delivered.
 15. The system reminds the licensing manager in time of expiring licenses.
 16. The system generates new license agreement offer based on a template and sends this offer to the email of license manager. License manager must be able to change the template-based renewal offer. 
 4. Release engineer can easily notify users of versions that need to be updated.
