@@ -17,11 +17,29 @@ Licensing Manger
 ### Postconditions
 * License agreement draft template is updated with the information that the licensing manager inserted. 
 
-### Ideal Scenario 
+### Scenario 
 * Licensing manager clicks on the desired license. 
 * On the license page that opens, he clicks on "Create License Agreement Draft" button.
 * This opens a small window that displays the license agreement draft text taken from the database based on the license type. This text contains standard agreement provisions, instructions on how to proceed with license application process and the address of the company.
 * Licensing manager can place the cursor to any line in the template and change or insert text, for example an addressee name.
 
+## Use Case 2
+### Description
+The system reminds the licensing manager in time of expiring licenses.
 
+### Actors
+Licensing Manger
 
+### Preconditions
+* Licensing manager has logged in with company credentials
+* Licensing manager is on the front page.
+
+### Postconditions
+* List of licenses that will expire in 30 days is displayed to licensing manager.
+
+### Scenario
+* Licensing manager sees that the notification "Expiring licenses" has changed the background color from gray to red.
+* Licensing manger clicks on this button.
+* This opens a page that reads "There are X licenses expiring in 30 days" in the beginning. 
+* This page also displays the list of licenses that are about to expire, with a button on the right of each entry to open license details. 
+ 
