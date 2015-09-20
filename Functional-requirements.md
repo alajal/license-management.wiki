@@ -2,10 +2,11 @@
 Client's company gives out licenses of their produced software and needs a more automated system to handle  license management. The company needs to keep an eye on license life cycle. The system should store information about the license state, life cycle of every made license (what has been done with license), license contact persons, authorized users of the license, product and release information of the license. The system is to be used internally by the client. User experience must be efficient for two of its main users - the release engineer and the licensing manager. Licensing manager is the person who communicates with the representatives of academic institutions and companies who are applying for a license and negotiates license agreements with them. Once a license agreement is signed, it is the responsibility of the release engineer to deliver the software and also the future updates.  
 
 ### Functional Requirements - what client wants and what a software system should do
-2. The licensing manager and release engineer can log in to the system with their company credentials. 
-3. Licensing manager can add data about applicant to the system.
-4. Added data about applicant will be saved to the system's database.
-5. Licensing manager must be able to use the template of license agreement draft that is based on the license type.
+1. The licensing manager and release engineer can log in to the system with their company credentials.  
+2. Licensing manager can add data about applicant to the system.
+3. Added data about applicant will be saved to the system's database.
+4. Licensing manager must be able to choose/get the template of license agreement draft.
+5. License agreement drafts have at least two types - academic and commercial. The content of those drafts will be specified during the software developing process.
 6. Licensing manager must be able to change information that comes from the license agreement draft template.
 7. After the licensing manager has added the applicant's name and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant from the system.
 8. Licensing manager and release engineer can register predefined license events for each license. License events are as follows: ApplicationFormAccepted, ApplicationFormRejected, AgreementDraftSent, AgreementDraftAccepted, AgreementDraftRejected, SignedContractReceived, ReleaseDelivered, RenewalOffered, RenewalAccepted, RenewalRejected. 
