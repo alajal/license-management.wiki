@@ -1,9 +1,9 @@
 ### Non-Functional Requirements for Usability and Performance - how the system will do so what it must do
-1. The licensing manager is willing to use the system continuously to negotiate and grant licenses. The user interface of the license management system must be usable without any documented instructions - user must understand how to move between different tabs, save or change and open/close templates, drafts and any other documents. Licensing manager must be able to create new license and new contact (applicant) with less than 5 minutes.
-1. Number of queries doesn't exceed 100 queries per day.
-2. Application is deployed in the client's infrastructure. Data is in the local webserver.
-3. For storing emails and for using an email service, a mail server is integrated in the system.
-4. LDAP is used to log in with company credentials. 
+
+1. Response time of one query is less than 5 seconds. Unless there are more than 4 queries coming at the same time, then it can take more seconds. We can use browser developer tools in order to check the time of one query.
+2. Application is deployed in the client's infrastructure. Data is in the local server. To test this requirement we will see if the whole license management system will work if it is connected with clients' local server. Then we will take off the local server and see if the system still works. If it doesn't we will make assumption that the system will only work with the client's server.
+4. System must use client's mail server in order to send emails to the customers. 
+3. LDAP is used to log in with company credentials. 
 5. The number of simultaneous users is at most 10.
 6. The number of new entries in the database is less than 10,000 per year.
 7. Kasutajaliides on veebiserveri põhine; web application supports the following web browsers: Edge, Safari, Chrome, Mozilla, IE, Opera,
