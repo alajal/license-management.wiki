@@ -18,9 +18,16 @@ We gather feedback mostly via Skype or email as the client is less available for
 
 ## Scope
 
-The list of known tasks are in https://trello.com/b/6bJpfgEe/licenese-management in To Do column. This list is not complete, some tasks will be added, if client decides to have more functionalities and some functionalities will be turned into smaller tasks during the following iterations. 
+The list of currently identified tasks are in https://trello.com/b/6bJpfgEe/licenese-management in To Do column. This list is not complete, some tasks will be added, if client decides to have more functionalities and some functionalities will be turned into smaller tasks during the following iterations. 
 
-Tasks are planned by priorities that client will set. Every person will take the top task from the To do list and will assign it to him/herself. It is very difficult to say the amount of time that every task will take. It can be said that every task will take between 2-48 hours, it depends if the developers have to learn something new in order to complete the task. 
+Tasks are planned by priorities that client will set. Every person will take the top task from the To do list and will assign it to him/herself.The initial estimation of the time each task will take is color-coded in Trello in the following way:
+Grey: 0-2h
+Green: 2-6h
+Yellow: 6-12h
+Orange: 12-16h
+Red: 16-32h
+Blue: 32-40h
+Purple: 40h+
 
 ## Tools for Developing
 * Maven
