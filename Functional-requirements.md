@@ -6,13 +6,12 @@ Client's company gives out licenses of their produced software and needs a more 
 2. Licensing manager can add data about applicant to the system.
 3. Added data about applicant will be saved to the system's database.
 4. Licensing manager must be able to choose/get the template of license agreement draft.
-5. License agreement drafts have at least two types - academic and commercial. The content of those drafts will be specified during the software developing process.
+5. License agreement drafts (templates) have two types - academic and commercial. The content of those drafts will be specified during the software developing process with client.
 6. Licensing manager must be able to change information that comes from the license agreement draft template.
-7. After the licensing manager has added the applicant's name and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant from the system.
-8. Licensing manager and release engineer can register predefined license events for each license. License events are as follows: ApplicationFormAccepted, ApplicationFormRejected, AgreementDraftSent, AgreementDraftAccepted, AgreementDraftRejected, SignedContractReceived, ReleaseDelivered, RenewalOffered, RenewalAccepted, RenewalRejected. 
-9. Licensing manager must be able to change the state of the license to Negotiated, Canceled, Waiting for Signature, Active, Expiration Nearing or Terminated.
-10. Licensing manager and release engineer can query licenses based on their states. 
-11. Licensing manager can add information about the license's contact persons and later query this information.
+7. After the licensing manager has added the applicant's information and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant through the system.
+8. Licensing manager must be able to change the state of the license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
+9. Licensing manager and release engineer can query licenses based on their states. 
+10. Licensing manager can add information about the license's contact persons and later query this information.
 12. Licensing manager can add information about the users who are allowed to use the license to the system and later query the licensed users. 
 13. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
 14. Licensing manager and release engineer can create new release entries in the system and attach them to products. 
