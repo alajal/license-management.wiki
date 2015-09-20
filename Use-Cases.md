@@ -5,7 +5,7 @@
 ### Description
 Licensing manager must be able to change information that comes from the license agreement draft template.
 
-[Trello task for this functional requirement](https://trello.com/c/8yydHBaE/10-display-expiring-licenses)
+[Trello task for this functional requirement](https://trello.com/c/RhThU45K/22-generate-license-agreement-draft-template)
 
 ### Actors
 Licensing Manger
@@ -29,6 +29,8 @@ Licensing Manger
 ## Use Case 2
 ### Description
 The system reminds the licensing manager in time of expiring licenses.
+
+[Trello task for this functional requirement](https://trello.com/c/8yydHBaE/10-display-expiring-licenses) 
 
 ### Actors
 Licensing Manger
