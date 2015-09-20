@@ -1,10 +1,11 @@
 
 ## Iteration 1
-* [Project plan](https://github.com/alajal/license-management/wiki/Project-plan)
+* [Project Plan](https://github.com/alajal/license-management/wiki/Project-plan)
 
-* [Functional requirements](https://github.com/alajal/license-management/wiki/Functional-requirements)
+* [Functional Requirements](https://github.com/alajal/license-management/wiki/Functional-requirements)
 
-* [Non-functional requirements](https://github.com/alajal/license-management/wiki/Non-functional-requirements)
+* [Non-Functional Requirements](https://github.com/alajal/license-management/wiki/Non-functional-requirements)
 
-* [Analysis document ](https://github.com/alajal/license-management/wiki/Analysis-document-%28needed-by-the-client%29)
+* [Analysis Document ](https://github.com/alajal/license-management/wiki/Analysis-document-%28needed-by-the-client%29)
+*[Use Cases](https://github.com/alajal/license-management/wiki/Use-Cases)
 
