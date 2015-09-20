@@ -25,6 +25,7 @@ Client's company gives out licenses of their produced software and needs a more 
 21. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
 22. Release engineer must be able to query about license owners who have updated and not updated software.
 23. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
+24. LDAP is used to log in with company credentials. 
 
 ###Nice-to-have Functional Requirements
 21. Support management. The system is able to receive clients' questions about software installation and display the questions to the release engineer and licensing manager. Licensing manager and release engineer are able to respond to the questions. Questions-reply tread is displayed in the system. 
