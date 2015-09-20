@@ -41,5 +41,5 @@ Licensing Manger
 * Licensing manager sees that the notification "Expiring licenses" has changed the background color from gray to red.
 * Licensing manger clicks on this button.
 * This opens a page that reads "There are X licenses expiring in 30 days" in the beginning. 
-* This page also displays the list of licenses that are about to expire, with a button on the right of each entry to open license details. 
+* This page also displays the list of licenses that are about to expire, with a button on the right of each license entry to open license details. 
  
