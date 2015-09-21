@@ -29,6 +29,19 @@ We try to follow agile software development: http://agilemanifesto.org/ . Tasks 
 * Blue: 32-40h
 * Purple: 40h+
 
+Tasks deliverable during the second iterations: 
+1. It is possible to create licenses and manage them -> headlines of the tasks (for more detailed instructions click on the task in Trello):
+* View licenses
+* View licenses of an organization
+* View license owners
+* View and add licensed users
+* View license's contact persons
+
+
+2. It is possible to create new applicant -> headlines of the tasks (for more detailed instructions click on the task in Trello):
+* Form for adding application data
+* View applications
+
 ## Tools for Developing
 * Maven
 * Jetty
