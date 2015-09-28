@@ -1,0 +1,1 @@
+[URLi koostamine Restiga](http://imgur.com/1rIDErC)
