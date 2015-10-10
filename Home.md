@@ -10,3 +10,12 @@
 
 * [Use Cases](https://github.com/alajal/license-management/wiki/Use-Cases)
 
+
+## Iteration 2
+
+### Application
+Covered core use cases: 
+
+* Add, view and edit license(s)
+* Add and view product(s)
+* 
