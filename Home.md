@@ -15,9 +15,25 @@
 
 Application's testing environment: https://license-management.herokuapp.com/
 
+Task: https://trello.com/c/7Tx6T79G
+
 ### Application
 Covered core use cases: 
 
-* Add, view and edit license(s)
-* Add and view product(s)
+* Add, view and edit license(s)    
+Tasks:   
+https://trello.com/c/9uAE00OF      
+https://trello.com/c/Ybc0XTiz
+
+* Add and view product(s)    
+Tasks:     
+https://trello.com/c/4lTRXYe7    
+
 * 
+
+### Build process and deployment
+
+See application's "Read me".
+
+### Continuous Integration
+
