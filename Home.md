@@ -31,9 +31,19 @@ https://trello.com/c/4lTRXYe7
 
 * 
 
-### Build process and deployment
-
+### Build process and deployment       
 See application's "Read me".
 
-### Continuous Integration
+### Continuous Integration    
+CI environment: https://travis-ci.org/alajal/license-management   
+
+### Detailed requirements    
+
+
+### UI wireframes/mockups    
+Axure valmis teha?
+
+### Scope     
+Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new task will be added during the course.   
+
 
