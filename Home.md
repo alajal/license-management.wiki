@@ -13,8 +13,7 @@
 
 ## Iteration 2
 
-Application's testing environment: https://license-management.herokuapp.com/
-
+Application's testing environment: https://license-management.herokuapp.com/         
 Task: https://trello.com/c/7Tx6T79G
 
 ### Application
@@ -35,9 +34,12 @@ https://trello.com/c/4lTRXYe7
 See application's "Read me".
 
 ### Continuous Integration    
-CI environment: https://travis-ci.org/alajal/license-management   
+CI environment: https://travis-ci.org/alajal/license-management        
+Task: https://trello.com/c/FQpt9FSF  
 
-### Detailed requirements    
+### Detailed requirements        
+
+ 
 
 
 ### UI wireframes/mockups    
