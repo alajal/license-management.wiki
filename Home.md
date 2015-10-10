@@ -13,6 +13,8 @@
 
 ## Iteration 2
 
+Application's testing environment: https://license-management.herokuapp.com/
+
 ### Application
 Covered core use cases: 
 
