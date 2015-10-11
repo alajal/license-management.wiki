@@ -11,7 +11,7 @@ Client's company gives out licenses of their produced software and needs a more 
 7. After the licensing manager has added the applicant's information and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant through the system.
 8. Licensing manager must be able to change the state of the license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
 9. Licensing manager and release engineer can query licenses based on their states. 
-10. Licensing manager can add information about the license's contact persons and later query this information.
+10. Licensing manager can add information about the license's contact persons and edit/delete this information.
 11. Licensing manager can add information about the users who are allowed to use the license and later query the licensed users. 
 12. Licensing manager can add new software product entries to the system and attach the product to a license in the system. 
 13. Licensing manager and release engineer can create new release entries and attach them to products. 
