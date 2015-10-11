@@ -67,5 +67,25 @@ Licensing Manger
 ### Scenario 
 * Licensing manager clicks the button "Add Authorized Users".
 * Licensing manger fills the mandatory fields "First name", "Surname", "Email" and an optional field "Occupation"
-* Licensing manager clicks the save button.
+* Licensing manager clicks the "Save" button.
 * New entry is displayed in the table of authorized users located above "Add Authorized Users" button.
+
+##Use Case 4
+###Description
+Licensing manager can add data about applicant to the system.
+
+###Actors
+Licensing Manager
+
+### Preconditions
+* Licensing manager has logged in with company credentials
+* Licensing manager is on the main page.
+
+### Postconditions
+* New license entry has been created and it appears in "View licenses" page. 
+
+### Scenario 
+* Licensing manager clicks "Add License" from the "Licenses" accordion navigation menu or clicks on a shortcut (to be agreed on) which opens this functionality.
+* Licensing manger fills the mandatory fields "Product" (drop-down menu of registered products), "Name", "Organization", "Email" and optional fields "Skype", "Phone", "Application Area".
+* Licensing manager clicks the "Save" button.
+* New entry is displayed on the "View Licenses" page.
