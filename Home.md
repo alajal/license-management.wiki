@@ -63,13 +63,17 @@ License management system is an application developed to the client who is issui
 * possibility to view all the registered licenses
 * possibility to open license profile which contains the following functionality:
   * possibility to edit Applicant Name, Organization, Email, Phone, Skype, Application Area and save the changes
-  * possibility to view registered authorized users and add a new one, with the table updated with the new authorised user data after the release manager clicks the save button
+  * possibility to view registered authorized users and add a new one, with the table updated with the new authorized user data after the release manager clicks the save button. Mandatory information about authorized user includes first name, surname, email. Occupation is an optional field.
+* possibility to register License Owner, by filling in a form with the following mandatory fields: Name, Address, Webpage, Registration Code, and the following optional fields: Phone, Bank Account, Fax, Faculty.
+* possibility to view registered license owners. 
 
 **Removals:**
+No removals compared to the first iteration.
 
 **Changes:**
 * license form contains a mandatory Product field - a drop-down menu of all the registered products in alphabetical order
 
 **Known Bugs:**
+No identified bugs.
 
 **Bug Fixes:**
