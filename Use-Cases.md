@@ -50,14 +50,22 @@ Licensing Manger
 
 ##Use Case 3
 ###Description
-Licensing manager can add data about applicant to the system.
+Licensing manager can add information about the users who are allowed to use the license.
 
 ###Actors
 Licensing Manger
 
+[Trello task for this functional requirement](https://trello.com/c/Ybc0XTiz)
+
 ### Preconditions
+* Licensing manager has logged in with company credentials
+* Licensing manager is on the "View License Profile" page.
 
 ### Postconditions
-
+* Table that displays authorized users is updated with new authorized user's data. 
 
 ### Scenario 
+* Licensing manager clicks the button "Add Authorized Users".
+* Licensing manger fills the mandatory fields "First name", "Surname", "Email" and an optional field "Occupation"
+* Licensing manager clicks the save button.
+* New entry is displayed in the table of authorized users located above "Add Authorized Users" button.
