@@ -36,7 +36,7 @@ See application's "Read me".
 CI environment: https://travis-ci.org/alajal/license-management        
 Task: https://trello.com/c/FQpt9FSF  
 
-### Detailed requirements        
+### Detailed Requirements        
 
  
 
