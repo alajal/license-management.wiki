@@ -74,7 +74,7 @@ Licensing Manger
 ###Description
 Licensing manager can add data about applicant to the system.
 
-Part of (https://trello.com/c/9uAE00OF)
+Part of https://trello.com/c/9uAE00OF.
 
 ###Actors
 Licensing Manager
