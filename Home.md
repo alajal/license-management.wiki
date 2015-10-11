@@ -43,7 +43,8 @@ Task: https://trello.com/c/FQpt9FSF
 
 
 ### UI wireframes/mockups    
-Axure valmis teha?
+https://drive.google.com/file/d/0B2xcg67X1hjnWEhUeXBhZU9tZE0/view?usp=sharing     
+Download .zip file. Click on random html file from the unzipped folder. The browser should show the interactive prototype.
 
 ### Scope     
 Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.   
