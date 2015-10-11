@@ -91,3 +91,11 @@ Licensing Manager
 * Licensing manger fills the mandatory fields "Product" (drop-down menu of registered products), "Name", "Organization", "Email" and optional fields "Skype", "Phone", "Application Area".
 * Licensing manager clicks the "Save" button.
 * New entry is displayed on the "View Licenses" page.
+
+###Use Case 5
+###Description
+
+
+###Actors
+Licensing manager
+
