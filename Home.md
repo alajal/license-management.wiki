@@ -49,3 +49,11 @@ Axure valmis teha?
 Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.   
 
 ### License management system release notes
+This page documents all the new features, enhancements and visible changes included in the License management system release.
+**Overview of the product:** 
+**Date of the release:** 
+11.10.2015
+**Additions:** 
+**Removals:**
+**Changes:**
+**Bug Fixes:**
