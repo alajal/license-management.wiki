@@ -99,7 +99,7 @@ Licensing manager can add information about the license's contact persons and ed
 ###Actors
 Licensing manager
 
-[Trello task for this functional requirement](https://trello.com/c/Ybc0XTiz)
+[Trello task for this functional requirement](https://trello.com/c/LWHzdm1f)
 
 ### Preconditions
 * Licensing manager has logged in with company credentials
