@@ -28,9 +28,8 @@ https://trello.com/c/Ybc0XTiz
 Tasks:     
 https://trello.com/c/4lTRXYe7    
 
-* 
 
-### Build process and deployment       
+### Build Process and Deployment       
 See application's "Read me".
 
 ### Continuous Integration    
