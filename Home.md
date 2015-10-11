@@ -48,4 +48,4 @@ Axure valmis teha?
 ### Scope     
 Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.   
 
-
+### License management system release notes
