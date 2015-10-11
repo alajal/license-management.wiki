@@ -107,14 +107,15 @@ Licensing manager
 
 ### Postconditions
 * Table that displays contact persons is updated with new contact person's data. 
+* In case of deletion or editing, database is updated and edited information is displayed. 
 
 ### Scenario 
-* Licensing manager clicks the button "Add Contact Person".
-* Licensing manger fills the mandatory fields "First name", "Surname", "Email", "Address", "Phone", and if necessary, ticks the checkbox "Is Primary Contact".
+* Licensing manager clicks the button "Add Contact Person" on the License profile page.
+* Licensing manger fills the mandatory fields "First name", "Surname", "Email", "Address", "Phone", and if necessary, ticks the check box "Is Primary Contact".
 * Licensing manager clicks the "Save" button.
 * New entry is displayed in the table of contact persons located above "Add Contact Person" button.
 * To edit a contact person's data, he clicks on the "Edit" button located on the right of each contact person's entry. This makes the fields editable.
-* Licensing manager edits the necessary fields and clicks the Save button. As a result, changes are saved to database.
-* To delete a contact person's data, he clicks on the Delete button on the right of each contact person entry. Confirmation box appears with yes/no options. Licensing manager confirms his wish to delete the contact person or rejects it. If he clicks on "yes", the person is deleted from database and his entry disappears from the table of contact persons. 
+* Licensing manager edits the necessary fields and clicks the Save button. As a result, changes are saved to database and updated information is displayed in the table.
+* To delete a contact person's data, he clicks on the Delete button on the right of each contact person's entry. Confirmation box appears with yes/no options. Licensing manager confirms his wish to delete the contact person or rejects it. If he chooses "yes", the person is deleted from database and his entry disappears from the table of contact persons. 
 
 
