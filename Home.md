@@ -49,8 +49,10 @@ Axure valmis teha?
 Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.   
 
 ### License management system release notes
-This page documents all the new features, enhancements and visible changes included in the License management system release.
+This page documents the new features and known bugs included in the License management system release.
+
 **Overview of the product:** 
+License management system is an application developed to the client who is issuing licenses for the software products that are developed in their company. It allows two of its main users - the licensing manager and the release engineer - to manage licenses from a central application, by enabling the release manager to register products and their releases, to register licenses, to connect licenses with their contact persons and authorized users, to send the license applicants/owners template-based notifications, i.e. license agreement drafts and reminders of the expiring licenses. Release engineer can query the license owners to whom it is necessary to send the software and the product updates. 
 
 **Date of the release:** 
 11.10.2015
