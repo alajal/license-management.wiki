@@ -47,4 +47,17 @@ Licensing Manger
 * Licensing manger clicks on this button.
 * This opens a page that reads "There are X licenses expiring in 30 days" in the beginning. 
 * This page also displays the list of licenses that are about to expire, with a button on the right of each license entry to open license details. 
- 
+
+##Use Case 3
+###Description
+Licensing manager can add data about applicant to the system.
+
+###Actors
+Licensing Manger
+
+### Preconditions
+
+### Postconditions
+
+
+### Scenario 
