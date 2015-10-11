@@ -54,14 +54,22 @@ This page documents the new features and known bugs included in the License mana
 
 **Overview of the product:** 
 License management system is an application developed to the client who is issuing licenses for the software products that are developed in their company. It allows two of its main users - the licensing manager and the release engineer - to manage licenses from a central application, by enabling the release manager to register products and their releases, to register licenses, to connect licenses with their contact persons and authorized users, to send the license applicants/owners template-based notifications, i.e. license agreement drafts and reminders of the expiring licenses. Release engineer can query the license owners to whom it is necessary to send the software and the product updates. 
-
 **Date of the release:** 
 11.10.2015
 
 **Additions:** 
+* possibility to register product with mandatory Name field and optional Release Number field
+* possibility to view all the registered products
+* possibility to view all the registered licenses
+* possibility to open license profile which contains the following functionality:
+  * possibility to edit Applicant Name, Organization, Email, Phone, Skype, Application Area and save the changes
+  * possibility to view registered authorized users and add a new one, with the table updated with the new authorised user data after the release manager clicks the save button
 
 **Removals:**
 
 **Changes:**
+* license form contains a mandatory Product field - a drop-down menu of all the registered products in alphabetical order
+
+**Known Bugs:**
 
 **Bug Fixes:**
