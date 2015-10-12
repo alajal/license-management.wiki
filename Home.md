@@ -79,5 +79,5 @@ No identified bugs.
 **Bug Fixes:**
 No bug fixes. 
 
-Iteration 2  tag (click on commit id): https://github.com/alajal/license-management/tags        
-Iteration 2 release: https://github.com/alajal/license-management/releases
+**Iteration 2 tag (click on commit id)**: https://github.com/alajal/license-management/tags        
+**Iteration 2 release:** https://github.com/alajal/license-management/releases
