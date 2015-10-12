@@ -78,3 +78,6 @@ No identified bugs.
 
 **Bug Fixes:**
 No bug fixes. 
+
+Iteration 2  tag: https://github.com/alajal/license-management/tags
+Iteration 2 release: https://github.com/alajal/license-management/releases
