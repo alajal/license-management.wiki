@@ -17,7 +17,7 @@ Client's company gives out licenses of their produced software and needs a more 
 13. Licensing manager and release engineer can create new release entries and attach them to products. 
 14. The system shows to release engineer license owners who need licensed software delivered.
 15. The system reminds the licensing manager in time of expiring licenses.
-16. The system generates new license agreement offer based on a template and sends this offer to the email of license manager. License manager must be able to change the template-based renewal offer. 
+16. The system generates new license agreement offer based on a template ~~and sends this offer to the email of license manager~~. License manager must be able to change the template-based renewal offer. 
 17. Licensing manager can ask the information about all the applications from the system. 
 18. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
 19. Licensing manager must be able to get hold of the activities associated (history) with the applicant/license owner.
