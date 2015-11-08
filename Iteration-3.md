@@ -21,13 +21,16 @@ License management system is an application developed to the client who is issui
 **Changes:**
 * form for adding data about a person who is authorized to use the license now opens as the last row in the table (instead of a separate form below the table).
 
+**Covered use cases**    
+
+
 **Known Bugs:**
 
 
 **Bug Fixes:**
 
 
-**Iteration 3 tag (click on commit id)**:        
+**Iteration 3 tag**:        
 **Iteration 3 release:** 
 
 Prototypes for:    
