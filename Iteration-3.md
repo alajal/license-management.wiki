@@ -36,11 +36,14 @@ Task: https://trello.com/c/jh6DN9YF
 
 ### Continuous Integration                                   
 
-### Detailed Requirements        
+### Requirements                        
+Prototypes for:    
+["3-step-licensing-process button" use case](https://drive.google.com/open?id=0B2xcg67X1hjnbl9aUEFxZUVXdnM)      
+["Licenses view" and "One license view and it's sub views"](https://drive.google.com/open?id=0B2xcg67X1hjnZVFoaU05ajFSUnM)   
  
 
 ### Scope     
-Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.
+Everything in Trello's "To Do" list is done by the end of the course.
 Tasks: 
 https://trello.com/c/ECfNCoDg                
  
@@ -54,15 +57,13 @@ https://trello.com/c/ECfNCoDg
 * application header contains bell shaped notification icon. If this bell is yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licenses expiring in 31 days.
 * a click on an entry in expiring licenses table leads to a license's profile page
 
-**Removals:**
-
 
 **Changes:**
 * form for adding data about a person who is authorized to use the license now opens as the last row in the table (instead of a separate form below the table).
 
 **Known Bugs:**                                           
-Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
-
+1. Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
+2. 
 
 **Bug Fixes:**
 
@@ -70,6 +71,3 @@ Re-adding chosen product and customer as new product or customer to database - h
 **Iteration 3 tag**:        
 **Iteration 3 release:** 
 
-Prototypes for:    
-["3-step-licensing-process button" use case](https://drive.google.com/open?id=0B2xcg67X1hjnbl9aUEFxZUVXdnM)      
-["Licenses view" and "One license view and it's sub views"](https://drive.google.com/open?id=0B2xcg67X1hjnZVFoaU05ajFSUnM)
