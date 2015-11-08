@@ -1,10 +1,37 @@
-### Iteration 3
+## Iteration 3
 
 ### License Management System Version 2.1 Release Notes
 This page documents the new features and known bugs included in the License management system release.
 
-**Overview of the product:** 
-License management system is an application developed to the client who is issuing licenses for the software products that are developed in their company. It allows two of its main users - the licensing manager and the release engineer - to manage licenses from a central application, by enabling the release manager to register products and their releases, to register licenses, to connect licenses with their contact persons and authorized users, to send the license applicants/owners template-based notifications, i.e. license agreement drafts and reminders of the expiring licenses. Release engineer can query the license owners to whom it is necessary to send the software and product updates. 
+Application's testing environment: https://license-management.herokuapp.com/         
+
+### Application
+Covered core use cases: 
+
+* xx                     
+Tasks:   
+
+* xx              
+Tasks:     
+ 
+
+
+### Build Process       
+See application's "Read me".
+
+### Automated tests           
+Task: https://trello.com/c/jh6DN9YF
+
+### Continuous Integration                                   
+
+### Detailed Requirements        
+ 
+
+### Scope     
+Everything in Trello's "To Do" list is done by the end of the course. The list will be modified and new tasks will be added during the course.
+Tasks: 
+https://trello.com/c/ECfNCoDg                
+ 
 
 **Date of the release:** 
 8.11.2015
@@ -20,9 +47,6 @@ License management system is an application developed to the client who is issui
 
 **Changes:**
 * form for adding data about a person who is authorized to use the license now opens as the last row in the table (instead of a separate form below the table).
-
-**Covered use cases**    
-
 
 **Known Bugs:**                                           
 Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
