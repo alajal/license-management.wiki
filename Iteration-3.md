@@ -6,13 +6,25 @@ This page documents the new features and known bugs included in the License mana
 Application's testing environment: https://license-management.herokuapp.com/         
 
 ### Application
-Covered core use cases: 
+Covered core use cases:                           
+* The system reminds the licensing manager in time of expiring licenses.              
+Task: https://trello.com/c/8yydHBaE                  
 
-* xx                     
+* Licensing manager can add information about the users who are allowed to use the license.              
+Task: https://trello.com/c/I191iHRg                    
+
+* Licensing manager can add data about applicant to the system.             
+Task: https://trello.com/c/p44jIcio                
+
+              
+
+Use cases in progress:      
+* Licensing manager must be able to change information that comes from the license agreement draft template.                     
 Tasks:   
+https://trello.com/c/RhThU45K                   
 
-* xx              
-Tasks:     
+* Licensing manager can add information about the license's contact persons and edit/delete this information                 
+Task: https://trello.com/c/LWHzdm1f          
  
 
 
