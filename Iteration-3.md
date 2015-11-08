@@ -18,7 +18,7 @@ License management system is an application developed to the client who is issui
 No removals compared to the first iteration.
 
 **Changes:**
-* license form contains a mandatory Product field - a drop-down menu of all the registered products in alphabetical order
+* form for adding data about a person who is authorised to use the license now opens as the last row in the table (instead of a separate form below the table).
 
 **Known Bugs:**
 No identified bugs.
@@ -26,8 +26,8 @@ No identified bugs.
 **Bug Fixes:**
 No bug fixes. 
 
-**Iteration 2 tag (click on commit id)**: https://github.com/alajal/license-management/tags        
-**Iteration 2 release:** https://github.com/alajal/license-management/releases
+**Iteration 3 tag (click on commit id)**:        
+**Iteration 3 release:** 
 
 Prototypes for:    
 ["3-step-licensing-process button" use case](https://drive.google.com/open?id=0B2xcg67X1hjnbl9aUEFxZUVXdnM)      
