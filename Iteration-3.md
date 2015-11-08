@@ -52,15 +52,18 @@ https://trello.com/c/ECfNCoDg
 8.11.2015
 
 **Additions:** 
-* possibility to edit data of the person who is authorised to use the license
-* possibility to delete data of the person who is authorised to use the license
-* application header contains bell shaped notification icon. If this bell is yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licenses expiring in 31 days.
-* a click on an entry in expiring licenses table leads to a license's profile page
-* added event system to log events. Events can be viewed on main page, separate view for all events and a view for individual license
+* Possibility to edit data of the person who is authorised to use the license
+* Possibility to delete data of the person who is authorised to use the license
+* Application header contains bell shaped notification icon. If this bell is yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licenses expiring in 31 days.
+* A click on an entry in expiring licenses table leads to a license's profile page
+* Added event system to log events. Events can be viewed on main page, separate view for all events and a view for individual license                         
+* 3-state-licensing-process button that allows user to add new customer and new product as well as create new license based this information           
+* Basic structure for adding license agreement draft template 
 
 
 **Changes:**
 * form for adding data about a person who is authorized to use the license now opens as the last row in the table (instead of a separate form below the table).
+* no separate "add license" link/button
 
 **Known Bugs:**                                           
 1. Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
