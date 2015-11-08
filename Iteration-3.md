@@ -56,6 +56,7 @@ https://trello.com/c/ECfNCoDg
 * possibility to delete data of the person who is authorised to use the license
 * application header contains bell shaped notification icon. If this bell is yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licenses expiring in 31 days.
 * a click on an entry in expiring licenses table leads to a license's profile page
+* added event system to log events. Events can be viewed on main page, separate view for all events and a view for individual license
 
 
 **Changes:**
