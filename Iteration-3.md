@@ -64,7 +64,7 @@ https://trello.com/c/ECfNCoDg
 
 **Known Bugs:**                                           
 1. Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
-2. 
+2. Licenses of a certain customer not displayed correctly on customer profile page.
 
 **Bug Fixes:**
 
