@@ -12,13 +12,13 @@ License management system is an application developed to the client who is issui
 **Additions:** 
 * possibility to edit data of the person who is authorised to use the license
 * possibility to delete data of the person who is authorised to use the license
-* application header contains bell shaped notification icon. If this bell turns yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licensed expiring in 31 days.
+* application header contains bell shaped notification icon. If this bell is yellow, there are licenses that will expire in 31 days. If this bell is white, there will be no licenses expiring in 31 days.
 
 **Removals:**
-No removals compared to the first iteration.
+
 
 **Changes:**
-* form for adding data about a person who is authorised to use the license now opens as the last row in the table (instead of a separate form below the table).
+* form for adding data about a person who is authorized to use the license now opens as the last row in the table (instead of a separate form below the table).
 
 **Known Bugs:**
 No identified bugs.
