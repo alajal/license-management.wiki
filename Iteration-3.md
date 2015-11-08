@@ -24,7 +24,7 @@ License management system is an application developed to the client who is issui
 **Covered use cases**    
 
 
-**Known Bugs:**
+**Known Bugs:**                                           
 Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
 
 
