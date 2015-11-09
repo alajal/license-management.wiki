@@ -69,7 +69,7 @@ https://trello.com/c/ECfNCoDg
 
 **Known Bugs:**                                           
 1. Re-adding chosen product and customer as new product or customer to database - https://trello.com/c/nUS4lc5o                
-2. Single product adding is missing: at the moment it is connected with whole licensing process, but it should be separate process as well - https://trello.com/c/bagkgbVB
+2. Single product adding is missing: at the moment it is connected with whole licensing process, but it should be separate process as well - https://trello.com/c/bagkgbVB                
 3. Cannot log out when using LDAP - https://trello.com/c/5nkRsdDP
 
 **Bug Fixes:**
