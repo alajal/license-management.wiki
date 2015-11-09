@@ -59,6 +59,8 @@ https://trello.com/c/ECfNCoDg
 * Added event system to log events. Events can be viewed on main page, separate view for all events and a view for individual license                         
 * 3-state-licensing-process button that allows user to add new customer and new product as well as create new license based this information           
 * Basic structure for adding license agreement draft template 
+* Logging in using LDAP
+* Automated tests for use cases 2 and 4
 
 
 **Changes:**
