@@ -12,9 +12,9 @@ Client meeting took place on 17th of November. In this meeting, we introduced th
 * in addition to events related to the main entity of the system, i.e. licenses, client would like to see on the main page events about changing customer data.  
 * there will be 3 mail templates - 'welcoming' template (where the client thanks the applicant for being interested in the product and explains further steps), 'expiration nearing' template and 'license expired' template. Template is a standard text message to be sent to the applicant/customer in one of the 3 above-mentioned situations, with the possibility to edit it beforehand.  
 * in 3-steps license creation process, there will be two additional dropdown choices - one for license type (which contains information about validity time and price) and one for mail template, with three possible values mentioned above. Two of those values can be probably automated.
-Client admitted that the progress was visible, but a lot of work remains to be done. 
 
-He emphasized that the most important feature was a working 3-steps license creation, with mail templates and license type.    
+Client admitted that the progress was visible, but a lot of work remains to be done. 
+He emphasized that the most important feature was a working 3-steps license creation, with mail templates and license type, which is a work in progress.    
 
 #### Release Notes
 
