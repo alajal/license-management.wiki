@@ -20,3 +20,4 @@ He emphasized that the most important feature was a working 3-steps license crea
 
 Additions
 * expiring licenses' notification in the header displays a tooltip with the number of licenses that will expire in 31 days
+* event logger for adding and modifying licenses
