@@ -25,3 +25,7 @@ Additions
 * "View profile" -> "View"
 * "Canceled" license to "Rejected"
 * Adding no license validity period in licensing process, in final phase where license is made                 
+* SSL
+
+Bug fixes:
+* Logging out with LDAP, no more redirecting to a broken URL when logging in
