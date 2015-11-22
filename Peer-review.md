@@ -13,7 +13,9 @@ Pull the code from the source code repository, build it and analyze the source c
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
 
 1. Problems and solutions -                                                
-                           
+* Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has instructions that make assumptions that the user has Windows operation system.                 
+*                             
+
 ## Acceptance test
 ### FR 1:
 This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that. 
