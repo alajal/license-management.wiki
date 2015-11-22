@@ -35,7 +35,7 @@ The left side(E) and right side *value* of the slider are not aligned with slide
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
 
 ### Problems and solutions                                               
-* Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has instructions that make assumptions that the user has Windows operation system.                 
+* Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has quite clear instructions how to install the application.                
 * Deployment instructions are based on using a Netbeans IDE with HTML5 support, but that is not necessarily needed to deploy the application. It would be good to also have simpler instructions, for example:
     1. Clone the repository.
     2. Install NodeJS.
