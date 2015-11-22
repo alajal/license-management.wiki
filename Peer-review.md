@@ -5,7 +5,7 @@ https://github.com/vladislavivanistsev/SuperCap
 ## Code review
 Pull the code from the source code repository, build it and analyze the source code. List found bugs, design issues, antipatterns, inefficient code, etc.                 
 
-### Code design, patters and efficency
+### Code design, patterns and efficiency
 Code is well written and structured following the conventions of modern web design. We would however like to give some suggestions about code separation and efficiency.
 
 * The content in main.html could be separated into different html files: sidemenu.html, main.html, modal.html. This would reduce the size of main.html drastically.
