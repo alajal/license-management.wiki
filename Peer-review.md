@@ -27,7 +27,7 @@ It would cut the length of your code in half.
 UI is easy to learn and follow. "How to use this app" modal definitely is a big plus.
 * For clarity, Anion and Cation labels should be added on top of the dropdown boxes, respectively. And models beneath them. Or double the amount of labels(add labels above dropdown boxes as well).
 * Right/left sides of the slider are not aligned with sliders.
-      E   --slider--  *value*
+      [ E   --slider--  *value* ]
 The left side(E) and right side *value* of the slider are not aligned with slider bars. Sliders have too big caps between each other while leaving the caps between both sides smaller than those between the sliders.
 * .white-background in styles.css is never used.
 
