@@ -14,7 +14,12 @@ From the source code, get the application up and running in your environment. De
 
 ### Problems and solutions -                                                
 * Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has instructions that make assumptions that the user has Windows operation system.                 
-*                             
+* Deployment instructions are based on using a Netbeans IDE with HTML5 support, but that is not necessarily needed to deploy the application. It would be good to also have simpler instructions, for example:
+    1. Clone the repository.
+    2. Install NodeJS.
+    3. Download dependencies (open a new command prompt, navigate to the project folder using cd     C:\absolute\path\to\project\supercap and type "npm install" and wait for dependencies to be downloaded)
+    4. Run the application (in the project folder run "node server.js").                           
+    5. The application is now running on localhost:3000.                             
 
 ## Acceptance test
 ### FR 1:
