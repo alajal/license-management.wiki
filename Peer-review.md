@@ -45,7 +45,7 @@ From the source code, get the application up and running in your environment. De
 * It should not be written, that the project is one IDE specific (needs one specific IDE), if there is no clear  (written) reason why it should. But using one IDE as an example makes installation process cleared for those who are new to software development.
                        
 
-## Acceptance test
+## Acceptance test - requirements are tested via live server
 ### FR 1:
 This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that. 
  
@@ -91,7 +91,7 @@ ix) done
 Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress. 
 
 ### FR 6:
-I was not able to test this functionality because of lack of printer :)
+After choosing the suitable anion, cation, CAS and electrode, I was able to click on the Print button which launched pop-up for printing or with possibility to save pdf file which is a printer friendly format. Unfortunately I was not able to print the page since there was no printer.
 
 All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group, it looks like you have put in a lot of effort to the project and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
