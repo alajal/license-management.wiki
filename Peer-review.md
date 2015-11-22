@@ -42,7 +42,7 @@ From the source code, get the application up and running in your environment. De
     3. Download dependencies (open a new command prompt, navigate to the project folder using cd     C:\absolute\path\to\project\supercap and type "npm install" and wait for dependencies to be downloaded)
     4. Run the application (in the project folder run "node server.js").                           
     5. The application is now running on localhost:3000.                                       
-* It should not be written, that the project is one IDE specific (needs one specific IDE), if there is no clear  (written) reason why it should. But it makes installation process cleared for those who are new to software development.
+* It should not be written, that the project is one IDE specific (needs one specific IDE), if there is no clear  (written) reason why it should. But using one IDE as an example makes installation process cleared for those who are new to software development.
                        
 
 ## Acceptance test
