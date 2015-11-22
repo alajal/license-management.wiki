@@ -15,7 +15,41 @@ A peer review should consist of the following:
 
 1. Problems and solutions -                                                
                            
-*  Acceptance test. Taking requirements into account, go through the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.
+## Acceptance test
+FR 1:
+This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that.  
+FR 2:
+i) I tried to insert the following CAS values in the format presented in wikipedia (https://en.wikipedia.org/wiki/List_of_CAS_numbers_by_chemical_compound) to https://peaceful-scrubland-7377.herokuapp.com/#/ and https://supercap.herokuapp.com/#/:
+12042-68-1
+18624-44-7
+1312-45-4
+but the application didn't do anything. I presume it's still work in progress or it expects the CAS number is some other format. If the latter holds true, maybe it would be a good idea to specify the expected format in the placeholder? 
+iii) Has this requirement changed? Currently the system supports the selection of anion and cation from the dropdown list, but not the type-in with autocomplete.
+iv) works nicely
+FR 3:
+This requirement seems to be 100% completed. Also, rotating and zooming-in are functional. These are great features, very nice job. If you have time, I would recommend imposing a lower and upper limit to zoom-in and zoom-out, because currently it disappears to nothing, if I zoom-in and out too much.
+FR 4:
+i) done
+ii)
+iii)
+iv) done
+v) seems to be fully functional
+vi) done
+vii) done. The sliders are not in paralllel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
+viii) works nicely
+ix) done
+FR 5:
+Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress.
+FR 6:
+I was not able to test this functionality because of lack of printer :)
+
+
+All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there is no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
+
+
+ 
+
+
 
 1. Correspondence to the functionality:            
 
