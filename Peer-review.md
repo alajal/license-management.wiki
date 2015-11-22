@@ -39,19 +39,29 @@ This requirement seems to be 100% completed. Also, rotating and zooming-in are f
 
 ### FR 4:
 i) done
-ii)
-iii)
-iv) done
-v) seems to be fully functional
-vi) done
-vii) done. The sliders are not in paralllel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
-viii) works nicely
-ix) done
-FR 5:
-Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress.
-FR 6:
-I was not able to test this functionality because of lack of printer :)
 
+ii)
+
+iii)
+
+iv) done
+
+v) seems to be fully functional
+
+vi) done
+
+vii) done. The sliders are not in parallel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
+
+
+viii) works nicely
+
+ix) done
+
+### FR 5:
+Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress.
+
+### FR 6:
+I was not able to test this functionality because of lack of printer :)
 
 All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there is no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
