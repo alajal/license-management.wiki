@@ -6,6 +6,22 @@ https://github.com/vladislavivanistsev/SuperCap
 Pull the code from the source code repository, build it and analyze the source code. List found bugs, design issues, antipatterns, inefficient code, etc.                 
 
 ### Code design, patters and efficency
+Code is well written and structured following the conventions of modern web design. We would however like to give some suggestions about code separation and efficiency.
+
+* The content in main.html could be separated into different html files: sidemenu.html, main.html, modal.html. This would reduce the size of main.html drastically.
+* /js/controllers/models.js contains defineRepresentation function/constructor, which is written twice. It should be possible to add it into a single function. Something like this(not tested):
+
+function newFunction(obj) {
+  var all = this.getAllAtoms();
+  var hetatm = this.removeSolvents(this.getHetatms(all));
+  ...
+}
+
+anion.defineRepresentation = function () {newFunction(this)};
+anion.defineRepresentation = function () {newFunction(this)};
+
+This way you might have to return the object in the newFunction().
+It would cut the length of your code in half.
 
 ### UI, bugs                                        
                                          
