@@ -23,8 +23,9 @@ anion.defineRepresentation = function () {newFunction(this)};
 This way you might have to return the object in the newFunction().
 It would cut the length of your code in half.
 
-### UI, bugs                                        
-                                         
+### UI, bugs
+
+
 ## Installation test 
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
 
