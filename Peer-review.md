@@ -50,15 +50,19 @@ From the source code, get the application up and running in your environment. De
 This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that. 
  
 ### FR 2:
-i) I tried to insert the following CAS values in the format presented in wikipedia (https://en.wikipedia.org/wiki/List_of_CAS_numbers_by_chemical_compound) to https://peaceful-scrubland-7377.herokuapp.com/#/ and https://supercap.herokuapp.com/#/:
+i) User can enter CAS number to input. I tried to insert the following CAS values in the format presented in wikipedia (https://en.wikipedia.org/wiki/List_of_CAS_numbers_by_chemical_compound) to https://peaceful-scrubland-7377.herokuapp.com/#/ and https://supercap.herokuapp.com/#/:
 
 12042-68-1
 
 18624-44-7
 
-1312-45-4
+1312-45-4             
 
-but the application didn't do anything. I presume it's still work in progress or it expects the CAS number is some other format. If the latter holds true, maybe it would be a good idea to specify the expected format in the placeholder? 
+7782-42-5
+
+but the application didn't do anything. It is said that the anion and the cation should be chosen automatically by the system when the user has entered a CAS number into a CAS number text box, but after entering the CAS number, no automatic choosing took place. I presume it's still work in progress or it expects the CAS number is some other format. If the latter holds true, maybe it would be a good idea to specify the expected format in the placeholder? 
+
+ii) There is no evidence that the CAS number is not valid, so it is difficult to test if the number is correct and exists in database.                                                                    
 
 iii) Has this requirement changed? Currently the system supports the selection of anion and cation from the dropdown list, but not the type-in with autocomplete.
 
@@ -91,7 +95,7 @@ ix) done
 Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress. 
 
 ### FR 6:
-After choosing the suitable anion, cation, CAS and electrode, I was able to click on the Print button which launched pop-up for printing or with possibility to save pdf file which is a printer friendly format. Unfortunately I was not able to print the page since there was no printer.
+After choosing the suitable anion, cation, CAS and electrode, I was able to click on the Print button which launched pop-up for printing. Unfortunately I was not able to print the page since there was no printer. Though live server did not provide the functionality of downloading the generated pdf file (which is printer friendly format) in printing pop-up, the locally installed application did. 
 
 All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group, it looks like you have put in a lot of effort to the project and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
