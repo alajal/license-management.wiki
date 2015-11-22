@@ -50,7 +50,7 @@ v) seems to be fully functional
 vi) done
 
 vii) done. The sliders are not in parallel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
-file:///home/siiri/Pictures/slider.png
+![](https://docs.google.com/document/d/1Wm9h-kOEKAV2o7am4joegbgFwv_Xb3g4BjW4maR3Ypg/edit)
 
 viii) works nicely
 
