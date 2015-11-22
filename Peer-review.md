@@ -18,7 +18,7 @@ function newFunction(obj) {
 }
 
 anion.defineRepresentation = function () {newFunction(this)};
-anion.defineRepresentation = function () {newFunction(this)};
+cation.defineRepresentation = function () {newFunction(this)};
 
 This way you might have to return the object in the newFunction().
 It would cut the length of your code in half.
@@ -35,14 +35,14 @@ The left side(E) and right side *value* of the slider are not aligned with slide
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
 
 ### Problems and solutions                                               
-* Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has quite clear instructions how to install the application, yet there are some problems.               
+* Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has specific instructions how to install the application.               
 * Deployment instructions are based on using a Netbeans IDE with HTML5 support, but that is not necessarily needed to deploy the application. It would be good to also have simpler instructions, for example:
     1. Clone the repository.
     2. Install NodeJS.
     3. Download dependencies (open a new command prompt, navigate to the project folder using cd     C:\absolute\path\to\project\supercap and type "npm install" and wait for dependencies to be downloaded)
     4. Run the application (in the project folder run "node server.js").                           
     5. The application is now running on localhost:3000.                                       
-* It should not be written, that the project is one IDE specific (needs one specific IDE). There are no obvious (written) reasons why it should be.
+* It should not be written, that the project is one IDE specific (needs one specific IDE), if there is no clear  (written) reason why it should.
                        
 
 ## Acceptance test
