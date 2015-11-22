@@ -16,10 +16,11 @@ A peer review should consist of the following:
 1. Problems and solutions -                                                
                            
 ## Acceptance test
-# FR 1:
+### FR 1:
 
-This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that.  
-FR 2:
+This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that. 
+ 
+### FR 2:
 i) I tried to insert the following CAS values in the format presented in wikipedia (https://en.wikipedia.org/wiki/List_of_CAS_numbers_by_chemical_compound) to https://peaceful-scrubland-7377.herokuapp.com/#/ and https://supercap.herokuapp.com/#/:
 12042-68-1
 18624-44-7
