@@ -12,7 +12,7 @@ Pull the code from the source code repository, build it and analyze the source c
 ## Installation test 
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
 
-1. Problems and solutions -                                                
+### Problems and solutions -                                                
 * Deployment wiki (https://github.com/vladislavivanistsev/SuperCap/wiki/_Deployment) has instructions that make assumptions that the user has Windows operation system.                 
 *                             
 
