@@ -5,9 +5,9 @@ https://github.com/vladislavivanistsev/SuperCap
 ## Code review
 Pull the code from the source code repository, build it and analyze the source code. List found bugs, design issues, antipatterns, inefficient code, etc.                 
 
-# Code design, patters and efficency
+### Code design, patters and efficency
 
-# UI, bugs                                        
+### UI, bugs                                        
                                          
 ## Installation test 
 From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.        
