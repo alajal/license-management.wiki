@@ -39,9 +39,9 @@ This requirement seems to be 100% completed. Also, rotating and zooming-in are f
 ### FR 4:
 i) done
 
-ii)
+ii) I guess it does work, because, for example there isn't data about 'FEP - gold - BMIm', but it still draws a graph based on some values. 
 
-iii)
+iii) 5-minutes mock works. You say the mock will be replaced with actual functionality. Does it mean that it will show the seconds or minutes that have passed till the calculation process started? Is the application usable while the calculation takes place?
 
 iv) done
 
@@ -50,19 +50,19 @@ v) seems to be fully functional
 vi) done
 
 vii) done. The sliders are not in parallel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
-![(https://docs.google.com/document/d/1Wm9h-kOEKAV2o7am4joegbgFwv_Xb3g4BjW4maR3Ypg/edit)]
+[Slider image](https://docs.google.com/document/d/1Wm9h-kOEKAV2o7am4joegbgFwv_Xb3g4BjW4maR3Ypg/edit)
 
-viii) works nicely
+viii) works really nicely. I'm not sure if this situation can happen, but if there are parameters that don't affect the graph, then maybe you can disable them. It's just a suggestion. 
 
 ix) done
 
 ### FR 5:
-Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress.
+Currently nothing happens when I click on the Export button while I have at least one input set present. I'm sure it's work in progress. 
 
 ### FR 6:
 I was not able to test this functionality because of lack of printer :)
 
-All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
+All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group, it seems like you have put in a lot of effort to the project and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
 
  
