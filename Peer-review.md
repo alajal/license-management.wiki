@@ -51,7 +51,7 @@ v) seems to be fully functional
 vi) done
 
 vii) done. The sliders are not in parallel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
-
+file:///home/siiri/Pictures/slider.png
 
 viii) works nicely
 
@@ -63,7 +63,7 @@ Currently nothing happens when I click on the Export button while I have at leas
 ### FR 6:
 I was not able to test this functionality because of lack of printer :)
 
-All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there is no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
+All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
 
  
