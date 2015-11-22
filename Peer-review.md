@@ -52,7 +52,7 @@ vi) done
 vii) done. The sliders are not in parallel with their corresponding values and names and they “slide over” the sliding area (in Firefox), but that's a minor GUI issue to be resolved at the end.
 [Slider image](https://docs.google.com/document/d/1Wm9h-kOEKAV2o7am4joegbgFwv_Xb3g4BjW4maR3Ypg/edit)
 
-viii) works really nicely. I'm not sure if this situation can happen, but if there are parameters that don't affect the graph, then maybe you can disable them. It's just a suggestion. 
+viii) works really nicely. I'm not sure if this situation can happen, but if there are parameters that don't affect the graph, then maybe you can disable them. It's just a suggestion, though. 
 
 ix) done
 
@@ -62,7 +62,7 @@ Currently nothing happens when I click on the Export button while I have at leas
 ### FR 6:
 I was not able to test this functionality because of lack of printer :)
 
-All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group, it seems like you have put in a lot of effort to the project and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
+All-in-all your team seems to be doing really well. You have stuck to the functional requirements, in the sense that there are no additional features in the application that have not been described in the functional requirements. The subject matters seems to be of value to its target group, it looks like you have put in a lot of effort to the project and there's no doubt that you as a highly motivated team will fix the small issues related to Export and CAS values by deadline. 
 
 
  
