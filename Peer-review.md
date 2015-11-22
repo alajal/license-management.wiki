@@ -17,20 +17,27 @@ A peer review should consist of the following:
                            
 ## Acceptance test
 ### FR 1:
-
 This functional requirement is completed. I like the idea that the introductory text opens in an overlay, and that it is divided into a block that gives a fast and clear overview of the application in the form of questions and a block that contains more specific information, in case reader should be interested in that. 
  
 ### FR 2:
 i) I tried to insert the following CAS values in the format presented in wikipedia (https://en.wikipedia.org/wiki/List_of_CAS_numbers_by_chemical_compound) to https://peaceful-scrubland-7377.herokuapp.com/#/ and https://supercap.herokuapp.com/#/:
+
 12042-68-1
+
 18624-44-7
+
 1312-45-4
+
 but the application didn't do anything. I presume it's still work in progress or it expects the CAS number is some other format. If the latter holds true, maybe it would be a good idea to specify the expected format in the placeholder? 
+
 iii) Has this requirement changed? Currently the system supports the selection of anion and cation from the dropdown list, but not the type-in with autocomplete.
+
 iv) works nicely
-FR 3:
+
+### FR 3:
 This requirement seems to be 100% completed. Also, rotating and zooming-in are functional. These are great features, very nice job. If you have time, I would recommend imposing a lower and upper limit to zoom-in and zoom-out, because currently it disappears to nothing, if I zoom-in and out too much.
-FR 4:
+
+### FR 4:
 i) done
 ii)
 iii)
@@ -53,6 +60,6 @@ All-in-all your team seems to be doing really well. You have stuck to the functi
 
 
 
-1. Correspondence to the functionality:            
+          
 
                                                           
