@@ -62,7 +62,7 @@ i) User can enter CAS number to input. I tried to insert the following CAS value
 
 but the application didn't do anything. It is said that the anion and the cation should be chosen automatically by the system when the user has entered a CAS number into a CAS number text box, but after entering the CAS number, no automatic choosing took place. I presume it's still work in progress or it expects the CAS number is some other format. If the latter holds true, maybe it would be a good idea to specify the expected format in the placeholder? 
 
-ii) There is no evidence that the CAS number is not valid, so it is difficult to test if the number is correct and exists in database.                                                                    
+ii) There is no clear understanding if the CAS number is valid, so it is difficult to test if the number is correct and exists in database. How would user know if the CAS number is in the database?                                                                   
 
 iii) Has this requirement changed? Currently the system supports the selection of anion and cation from the dropdown list, but not the type-in with autocomplete.
 
