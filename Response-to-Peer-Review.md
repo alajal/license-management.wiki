@@ -23,7 +23,8 @@ Haven't found how to run tests - there are test classes, but 'mvn test' doesn't 
 1. The licensing manager and release engineer can log in to the system with their company credentials.
 
 Trying login with admin/admin > page continues loading, seems never updates. Have found test authorized user 'Jhon Doe' but no instruction how to generate new password or way to change pass in UI. 'Logout' button works, so probably logging in is working. **-> login and out are now functional with LDAP**
-2. Licensing manager can add data about applicant to the system.
+
+2.  Licensing manager can add data about applicant to the system.
 
 Haven't found definition of applicant in this app **-> it's part of the 'Start licensing process'**
 
