@@ -20,7 +20,7 @@ Client's company gives out licenses of their produced software and needs a more 
 16. The system generates new mail body ~~license agreement offer~~ based on a template ~~and sends this offer to the email of license manager~~. License manager must be able to change the template-based renewal offer. 
 17. Licensing manager can ask the information about all the applications from the system. 
 18. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
-19. Licensing manager must be able to get hold of the activities associated (history) with the ~~applicant/license owner~~ license.
+19. Licensing manager must be able to get hold of the activities associated (history) with the ~~applicant/~~license owner and license.
 20. Licensing manager must be able to upload ~~add information about~~ license agreement draft.
 21. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
 22. Release engineer must be able to query about license owners who have updated and not updated software.
