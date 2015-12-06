@@ -102,7 +102,7 @@ License edit form available but doesn't work. Press 'edit' > change data > push 
 
 21. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
 
-License search doesn't work. Inser 'i-', expecting find 'i-Voting' > push 'search' button > nothing happens **-> search is mostly functional now; needs some minor fixes, though **
+License search doesn't work. Inser 'i-', expecting find 'i-Voting' > push 'search' button > nothing happens **-> search is mostly functional now; needs some minor fixes, though**
 
 22. Release engineer must be able to query about license owners who have updated and not updated software.
 
