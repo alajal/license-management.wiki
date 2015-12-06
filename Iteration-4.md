@@ -31,7 +31,7 @@ Bug fixes:
 * Logging out with LDAP, no more redirecting to a broken URL when logging in
 
 Tests
-####Test for "Response time of one query is less than 5 seconds."
+####Test for "Response time of one query is less than 5 seconds"
 After checking every functionality currently on webpage https://license-management.herokuapp.com, using Google Chrome's built in developer tools(F12>Network), the longest response time is around 1,12 seconds(functionality) and 1.9s for initial home page load(without cache).
 **General**
 Request URL:https://license-management.herokuapp.com/rest/sendMail/0/1
@@ -68,3 +68,5 @@ By using chrome's dev tools, loading time seems to be around 500ms(with cache) a
 
 
 Every other functionality on the page takes an average of 200-300ms.
+
+####Test for "browsers' support"
