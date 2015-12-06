@@ -16,7 +16,7 @@ Client side is Angular - popular, probably good approach
 No data validation on server side - what happens if someone would like use REST api directrly? 
 **-> REST API can be used directly, but it results in an error if wrong data type is submitted. This question could be addressed if we have time.**
 
-Haven't found how to run tests - there are test classes, but 'mvn test' doesn't run anything and no instructions in wiki
+Haven't found how to run tests - there are test classes, but 'mvn test' doesn't run anything and no instructions in wiki **-> fixed this, 'mvn test' now runs the tests, although some configuration is needed to run UI tests on localhost. Will add specific instructions to wiki.**
 
 ## Acceptance test
 
