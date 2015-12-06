@@ -84,5 +84,10 @@ Android 5 > Google Nexus 6 === navbar displayed, but Left and Right sides are on
 Pictures:    http://imgur.com/a/XcwQV
 Note: Pictures without additional text are made of Windows 10 > IE 11(latest) - 3 in total
 
+The following tests were made by using https://app.crossbrowsertesting.com trial account
+Windows 8 > Opera 33(latest) 1024x768 and 1280x1024, Opera 32 === OK
+Android Nexus 5_4.4 > Chrome > Mobile_44 1080x1920 === OK
+Mac_OSX 10.8 Safari 6.2 and Opera 32 > 1024x768 === OK
+
 **Conclusion**
 Website is responsive on all desktop browsers. Minor bugs with hand-held mobile devices.
