@@ -29,3 +29,38 @@ Additions
 
 Bug fixes:
 * Logging out with LDAP, no more redirecting to a broken URL when logging in
+
+Tests
+####Test for "Response time of one query is less than 5 seconds."
+After checking every functionality currently on webpage https://license-management.herokuapp.com, using Google Chrome's built in developer tools(F12>Network), the longest response time is around 1,12 seconds.
+**General**
+Request URL:https://license-management.herokuapp.com/rest/sendMail/0/1
+Request Method:PUT
+Status Code:204 No Content
+Remote Address:54.235.76.185:443
+**Response Headers**
+Connection:keep-alive
+Content-Length:0
+Date:Sun, 06 Dec 2015 10:36:39 GMT
+Server:Jetty(9.3.3.v20150827)
+Via:1.1 vegur
+**Request Headers**
+Accept:application/json, text/plain, */*
+Accept-Encoding:gzip, deflate, sdch
+Accept-Language:et-EE,et;q=0.8,en-US;q=0.6,en;q=0.4
+Connection:keep-alive
+Content-Length:77
+Content-Type:application/json;charset=UTF-8
+Cookie:JSESSIONID=2uvrjt4vpzx7yqqud4ri0pjq
+Host:license-management.herokuapp.com
+Origin:https://license-management.herokuapp.com
+Referer:https://license-management.herokuapp.com/
+User-Agent:Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.73 Safari/537.36
+**Request Payload**
+{id: 1, subject: "Meili pealkiri siia", body: "Sisu siia", licenseTypeId: 3}
+body: "Sisu siia"
+id: 1
+licenseTypeId: 3
+subject: "Meili pealkiri siia"
+
+By using the following linke to test our webpage initial loading time, it is around 926ms: http://tools.pingdom.com/fpt/#!/dpTrP1/https://license-management.herokuapp.com
