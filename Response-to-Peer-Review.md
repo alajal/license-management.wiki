@@ -1,10 +1,10 @@
-Code review
+## Code review
 
-45 warnings 'import never used' could be avoided by setting 'saving actions' up in ide
+45 warnings 'import never used' could be avoided by setting 'saving actions' up in ide -> thanks for the advice ;)
 
-Pretty much code in java and html files is commented out - no reason to save old/unuse code this way
+Pretty much code in java and html files is commented out - no reason to save old/unuse code this way -> it will be definitely refactored before delivering it to the customer
 
-Event class construct requires 6 argumets - decrease readability, could be used Builder pattern instead
+Event class construct requires 6 argumets - decrease readability, could be used Builder pattern instead -> ok
 
 MailBody class has private fields but no public getter/setters and doesn't use fileds internally either. Reflection?
 
@@ -12,18 +12,19 @@ No unit tests, but server side is simply REST api for CRUD actions, so probably 
 
 Client side is Angular - popular, probably good approach
 
-No data validation on server side - what happens if someone would like use REST api directrly?
+No data validation on server side - what happens if someone would like use REST api directrly? -> needs to be addressed 
 
 Haven't found how to run tests - there are test classes, but 'mvn test' doesn't run anything and no instructions in wiki
-Acceptance test
+
+## Acceptance test
 
 1. The licensing manager and release engineer can log in to the system with their company credentials.
 
-Trying login with admin/admin > page continues loading, seems never updates. Have found test authorized user 'Jhon Doe' but no instruction how to generate new password or way to change pass in UI. 'Logout' button works, so probably logging in is working.
+Trying login with admin/admin > page continues loading, seems never updates. Have found test authorized user 'Jhon Doe' but no instruction how to generate new password or way to change pass in UI. 'Logout' button works, so probably logging in is working. -> login and out are now functional with LDAP
 
 2. Licensing manager can add data about applicant to the system.
 
-Haven't found definition of applicant in this app
+Haven't found definition of applicant in this app -> it's part of the Create License process
 
 3. Added data about applicant will be saved to the system's database.
 
