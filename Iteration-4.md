@@ -20,12 +20,15 @@ He emphasized that the most important feature was a working 3-steps license crea
 
 Additions
 * expiring licenses' notification in the header displays a tooltip with the number of licenses that will expire in 31 days
-* event logger for adding and modifying licenses                                      
+* event logger for adding, modifying and deleting licenses, license customers and license statuses                                      
 * Finished licensing process through 3-phase-licensining button
 * "View profile" -> "View"
 * "Canceled" license to "Rejected"
 * Adding no license validity period in licensing process, in final phase where license is made                 
 * SSL
+* Email functionality implemented(sending text only and sending with attachment)
+* Search box functionality added(searching licenses, customers, products) by different values and license statuses
+
 
 Bug fixes:
 * Logging out with LDAP, no more redirecting to a broken URL when logging in
