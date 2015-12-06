@@ -26,7 +26,7 @@ Trying login with admin/admin > page continues loading, seems never updates. Hav
 
 2.  Licensing manager can add data about applicant to the system.
 
-Haven't found definition of applicant in this app **-> it's part of the 'Start licensing process'**
+Haven't found definition of applicant in this app **-> it's part of the 'Start licensing process'. Applicant is the representative of organization and the first party to ask the license, so our client calls that person "Applicant"**
 
 3. Added data about applicant will be saved to the system's database. 
 
@@ -38,11 +38,11 @@ Not implemented/not found **-> it's now implemented, with changed wording, as th
 
 5. License agreement drafts (templates) have two types - academic and commercial. The content of those drafts will be specified during the software developing process with client.
 
-Not implemented/not found **-> now it's implemented**
+Not implemented/not found **-> now it's implemented. The drafts are made by client with specific keywords that will be replaced with actual data about the license and customer.**
 
 6. Licensing manager must be able to change information that comes from the license agreement draft template.
 
-Not implemented/not found **-> it's now implemented, with changed wording, as the requirement was initially misunderstood**
+Not implemented/not found **-> it's now implemented, with changed wording, as the requirement was initially misunderstood. Agreement draft template is mailbody and that can be found under specific license view when user has chosen license type. Every license type will give choice of specific mailbodys/templates.**
 
 7. After the licensing manager has added the applicant's information and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant through the system.
 
@@ -54,7 +54,7 @@ Not implemented/not found **-> now it's implemented**
 
 9. Licensing manager and release engineer can query licenses based on their states.
 
-Not implemented/not found **-> this is part of the search logic which mostly works, but needs some minor additions which will implemented by 16th of December latest**
+Not implemented/not found **-> this is part of the search logic which mostly works, but needs some minor additions which will implemented by 16th of December latest. Licenses can be sorted by their states**
 
 10. Licensing manager can add information about the license's contact persons and edit/delete this information.
 
@@ -70,7 +70,7 @@ Not implemented/not found **-> this is part of the search logic which mostly wor
 
 13. Licensing manager and release engineer can create new release entries and attach them to products.
 
-Release entries could be found under product, but create/add new releases to products functionality not found **-> now it's implemented**
+Release entries could be found under product, but create/add new releases to products functionality not found **-> now it's implemented. it can be done under one product ->edit button->add release**
 
 14. The system shows to release engineer license owners who need licensed software delivered.
 
@@ -90,7 +90,7 @@ Not implemented/not found **-> All the licenses with their states can be viewed 
 
 18. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
 
-Not implemented/not found **-> This information can be found under View Licenses -> View**
+Not implemented/not found **-> Applicant is customer.This information can be found under View Licenses -> View**
 
 19. Licensing manager must be able to get hold of the activities associated (history) with the applicant/license owner license.
 
