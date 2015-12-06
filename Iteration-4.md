@@ -73,3 +73,16 @@ By using chrome's dev tools, loading time seems to be around 500ms(with cache) a
 Every other functionality on the page takes an average of 200-300ms.
 
 ####Test for "browsers' support"
+The following tests were made by using https://www.browserstack.com trial account.
+Windows 10 > IE 11(latest) === OK
+Windows 10 > Firefox 42(latest) === OK
+Windows 10 > Chrome 46(latest) === OK
+Windows 8.1 > Windows Phone > Nokia Lumia 930 === (navbar not displayed correctly)
+iOS > Apple > iPhone 6 Plus 8 === navbar displayed, but Left and Right sides are on the wrong lines
+Android 5 > Google Nexus 6 === navbar displayed, but Left and Right sides are on the wrong lines
+
+Pictures:    http://imgur.com/a/XcwQV
+Note: Pictures without additional text are made of Windows 10 > IE 11(latest) - 3 in total
+
+**Conclusion**
+Website is responsive on all desktop browsers. Minor bugs with hand-held mobile devices.
