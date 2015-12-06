@@ -18,11 +18,10 @@ He emphasized that the most important feature was a working 3-steps license crea
 
 #### Release Notes
 
-### Additions
-* expiring licenses' notification in the header displays a tooltip with the number of licenses that will expire in 31 days
-* event logger for adding, modifying and deleting licenses, license customers and license statuses                                      
-* Finished licensing process through 3-phase-licensining button
-* Adding no license validity period in licensing process, in final phase where license is made                 
+#### Additions
+* Expiring licenses' notification in the header displays a tooltip with the number of licenses that will expire in 31 days
+* Event logger for adding, modifying and deleting licenses, license customers and license statuses                                      
+* Finished licensing process through 3-phase-licensining button              
 * SSL
 * Email functionality implemented (sending text only and sending with attachment)
 * Search box functionality added(searching licenses, customers, products) by different values and license statuses
@@ -30,13 +29,19 @@ He emphasized that the most important feature was a working 3-steps license crea
 * License type can be made and it can be connected with mail template
 * License "View" is made editable
 * Adding mail template/body/text and uploading file (as base64)
+* CRUD operations for Releases
+* CRU operations from License contact persons
 
-### Changes
-* When registering a Product from Add Product, adding a release is optional.
+
+#### Changes
+* When registering a Product from 'Add Product' menu button, adding a release is optional.
 * "View profile" changed to "View"
 * License status "Canceled" changed to "Rejected"
-
-### Bug fixes
+* Products and their corresponding releases are displayed in accordion menu
+* License validity period logic was changed - 'Valid From' is the Date when license status was changed to ACTIVE and 'Valid Till' is calculated as the sum of that date and duration which is fetched from the license's type
+* Notify button add to 'Deliveries' workflow. A click on this buttons opens a page where the release engineer can register the release to be delivered and choose the mail template as a result of which the mail body is prefilled with the text inserted at 'Add mail template' workflow. Release engineer is expected to add the link to where software is stored to the mail body. Click on the Send button sends mail to the contact persons connected with the license, and automatically registers the delivery date. 
+    
+#### Bug fixes
 * Logging out with LDAP, no more redirecting to a broken URL when logging in
 
 ####Tests
