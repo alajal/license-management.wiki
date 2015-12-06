@@ -29,6 +29,9 @@ Additions
 * Email functionality implemented(sending text only and sending with attachment)
 * Search box functionality added(searching licenses, customers, products) by different values and license statuses
 * Tests
+* License type can be made and it can be connected with mail template
+* License "View" is made editable
+* Adding mail template/body/text and uploading file (as base64)
 
 
 Bug fixes:
