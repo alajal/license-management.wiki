@@ -67,4 +67,4 @@ By using the following linke to test our webpage initial loading time, it is aro
 By using chrome's dev tools, loading time seems to be around 500ms(with cache) and 1.9s (without cache). 
 
 
-Every other functionality on the page takes an average of 
+Every other functionality on the page takes an average of 200-300ms.
