@@ -5,10 +5,10 @@ Client's company gives out licenses of their produced software and needs a more 
 1. The licensing manager and release engineer can log in to the system with their company credentials.  
 2. Licensing manager can add data about applicant to the system.
 3. Added data about applicant will be saved to the system's database.
-4. Licensing manager must be able to choose/get the template of license agreement draft.
-5. License agreement drafts (templates) have two types - academic and commercial. The content of those drafts will be specified during the software developing process with client.
-6. Licensing manager must be able to change information that comes from the license agreement draft template.
-7. After the licensing manager has added the applicant's information and corrected any other information in the template-based license agreement draft, he can send it to the email of the applicant through the system.
+4. Licensing manager must be able to create and choose~~/get~~ the template of the mail body (i.e. the standard texts used in the following three scenarios: welcoming message and instructions on how to proceed after a company or a university has applied for a license, notification about license nearing its expiration date, and notification that the license has expired ~~license agreement draft~~.
+5. Licenses ~~agreement drafts (templates)~~ have two types - academic and commercial. The content of those drafts will be specified during the software developing process with client.
+6. Licensing manager must be able to change information that comes from the mail ~~license agreement~~ draft template.
+7. After the licensing manager has added the applicant's information and corrected any other information in the template-based ~~license agreement draft~~ mail body, he can send it to the email of the applicant through the system.
 8. Licensing manager must be able to change the state of the license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
 9. Licensing manager and release engineer can query licenses based on their states. 
 10. Licensing manager can add information about the license's contact persons and edit/delete this information.
@@ -17,11 +17,11 @@ Client's company gives out licenses of their produced software and needs a more 
 13. Licensing manager and release engineer can create new release entries and attach them to products. 
 14. The system shows to release engineer license owners who need licensed software delivered.
 15. The system reminds the licensing manager in time of expiring licenses.
-16. The system generates new license agreement offer based on a template ~~and sends this offer to the email of license manager~~. License manager must be able to change the template-based renewal offer. 
+16. The system generates new mail body ~~license agreement offer~~ based on a template ~~and sends this offer to the email of license manager~~. License manager must be able to change the template-based renewal offer. 
 17. Licensing manager can ask the information about all the applications from the system. 
 18. Licensing manager must be able to get hold of the information about applicant's organization, contact person, email, phone, address.
 19. Licensing manager must be able to get hold of the activities associated (history) with the ~~applicant/license owner~~ license.
-20. Licensing manager must be able to add information about license agreement.
+20. Licensing manager must be able to upload ~~add information about~~ license agreement draft.
 21. Licensing manager must be able to get information about licenses and the owners through inquiry by license state, license owner, license agreement number, license type.
 22. Release engineer must be able to query about license owners who have updated and not updated software.
 23. Release engineer must be able to notify clients with licensed software about updates and the system must remember the notification action - who have been notified and who not.
