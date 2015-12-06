@@ -7,6 +7,7 @@ Pretty much code in java and html files is commented out - no reason to save old
 Event class construct requires 6 argumets - decrease readability, could be used Builder pattern instead **-> good advice**
 
 MailBody class has private fields but no public getter/setters and doesn't use fileds internally either. Reflection?
+** -> it now has public getters and setters**
 
 No unit tests, but server side is simply REST api for CRUD actions, so probably unit tests are not required
 
