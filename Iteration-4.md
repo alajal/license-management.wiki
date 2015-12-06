@@ -28,6 +28,7 @@ Additions
 * SSL
 * Email functionality implemented(sending text only and sending with attachment)
 * Search box functionality added(searching licenses, customers, products) by different values and license statuses
+* Tests
 
 
 Bug fixes:
