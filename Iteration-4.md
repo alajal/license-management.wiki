@@ -32,7 +32,7 @@ Bug fixes:
 
 Tests
 ####Test for "Response time of one query is less than 5 seconds."
-After checking every functionality currently on webpage https://license-management.herokuapp.com, using Google Chrome's built in developer tools(F12>Network), the longest response time is around 1,12 seconds.
+After checking every functionality currently on webpage https://license-management.herokuapp.com, using Google Chrome's built in developer tools(F12>Network), the longest response time is around 1,12 seconds(functionality) and 1.9s for initial home page load(without cache).
 **General**
 Request URL:https://license-management.herokuapp.com/rest/sendMail/0/1
 Request Method:PUT
@@ -64,3 +64,7 @@ licenseTypeId: 3
 subject: "Meili pealkiri siia"
 
 By using the following linke to test our webpage initial loading time, it is around 926ms: http://tools.pingdom.com/fpt/#!/dpTrP1/https://license-management.herokuapp.com
+By using chrome's dev tools, loading time seems to be around 500ms(with cache) and 1.9s (without cache). 
+
+
+Every other functionality on the page takes an average of 
