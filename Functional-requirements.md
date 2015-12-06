@@ -7,7 +7,7 @@ Client's company gives out licenses of their produced software and needs a more 
 3. Added data about applicant will be saved to the system's database.
 4. Licensing manager must be able to create and choose~~/get~~ the template of the mail body (i.e. the standard texts used in the following three scenarios: welcoming message and instructions on how to proceed after a company or a university has applied for a license, notification about license nearing its expiration date, and notification that the license has expired ~~license agreement draft~~.
 5. Licenses ~~agreement drafts (templates)~~ have two types - academic and commercial. The content of those drafts will be specified during the software developing process with client.
-6. Licensing manager must be able to change information that comes from the mail ~~license agreement~~ draft template.
+6. Licensing manager must be able to change information that comes from the mail ~~license agreement~~ body template.
 7. After the licensing manager has added the applicant's information and corrected any other information in the template-based ~~license agreement draft~~ mail body, he can send it to the email of the applicant through the system.
 8. Licensing manager must be able to change the state of the license to negotiated, canceled, waiting for signature, active, expiration nearing or terminated.
 9. Licensing manager and release engineer can query licenses based on their states. 
