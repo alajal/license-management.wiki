@@ -9,3 +9,4 @@
 
 [Peer review](https://github.com/alajal/license-management/wiki/Peer-review)
 
+[Response to peer review](https://github.com/alajal/license-management/wiki/Response-to-Peer-Review)
