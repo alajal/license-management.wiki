@@ -31,6 +31,11 @@ He emphasized that the most important feature was a working 3-steps license crea
 * Adding mail template/body/text and uploading file (as base64)
 * CRUD operations for Releases
 * CRU operations from License contact persons
+* View of license owners who need software delivered/updated
+* Adding user roles for authorization when using LDAP
+* Make user data available for front-end
+* Hide UI elements based on user roles
+
 
 
 #### Changes
@@ -40,9 +45,12 @@ He emphasized that the most important feature was a working 3-steps license crea
 * Products and their corresponding releases are displayed in accordion menu
 * License validity period logic was changed - 'Valid From' is the Date when license status was changed to ACTIVE and 'Valid Till' is calculated as the sum of that date and duration which is fetched from the license's type
 * Notify button add to 'Deliveries' workflow. A click on this buttons opens a page where the release engineer can register the release to be delivered and choose the mail template as a result of which the mail body is prefilled with the text inserted at 'Add mail template' workflow. Release engineer is expected to add the link to where software is stored to the mail body. Click on the Send button sends mail to the contact persons connected with the license, and automatically registers the delivery date. 
+* Run automated tests using SauceLabs
+* 'Add new or choose existing customer' input
     
 #### Bug fixes
 * Logging out with LDAP, no more redirecting to a broken URL when logging in
+* Resolved "module not found" error in console before logging in
 
 ####Tests
 #####Test for "Response time of one query is less than 5 seconds"
