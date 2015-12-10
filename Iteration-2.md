@@ -1,6 +1,7 @@
 ## Iteration 2
 
 Application's testing environment: https://license-management.herokuapp.com/         
+-> **Heroku may not show the latest developments (for some unknown reasons)**                                 
 Task: https://trello.com/c/7Tx6T79G
 
 ### Application
