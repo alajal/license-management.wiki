@@ -32,7 +32,7 @@ He emphasized that the most important feature was a working 3-steps license crea
 * CRUD operations for Releases
 * CRU operations from License contact persons
 * View of license owners who need software delivered/updated
-* Adding user roles for authorization when using LDAP
+* Adding user roles for authorization when using LDAP - can be tested in University's network
 * Make user data available for front-end
 * Hide UI elements based on user roles
 
