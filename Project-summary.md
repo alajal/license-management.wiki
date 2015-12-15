@@ -15,7 +15,7 @@ At hindsight, we would try to do better in the following areas:
 ### What we have learned                                    
 **Aivar:**                                 
 
-**Anu:**                          
+**Anu**:                           
 
 **Jens:**                                               
 
