@@ -22,3 +22,4 @@ Viimasest kohtumisest kliendiga:
 - Kasutuseta authorised users meetodid profileLicense.js failis                             
 - Meili sisu peab olema õige taandega (ehk body peab olema html)                     
 - Teavitus (vb pop-up) et meil on saadetud                        
+- Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta
