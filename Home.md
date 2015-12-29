@@ -11,4 +11,6 @@
 
 [Response to peer review](https://github.com/alajal/license-management/wiki/Response-to-Peer-Review)                 
 
-[Project summary](https://github.com/alajal/license-management/wiki/Project-summary)
+[Project summary](https://github.com/alajal/license-management/wiki/Project-summary)                                  
+
+[BUGS](https://github.com/alajal/license-management/wiki/BUGS-to-fix)
