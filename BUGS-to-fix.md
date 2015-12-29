@@ -1,0 +1,24 @@
+Viimasest kohtumisest kliendiga:
+- uued litsentsid ülevalpool
+- 1 etapp: prefill fields + change nupu nimi (from Choose) - **Anu tegeleb**
+- Protsessi parandus: kohe meili saatmine, kogu info olemas.
+- näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule. 
+- kontaktisik kliendi kohta 
+- Meili vaatamine
+- Customer -> Product -> License -> Email
+- Meili template'i küljes ka subject võiks olla
+- Resonse meili saatmise peale (nt paariks sekundiks, nagu gmailis)
+- CRUD ops for meil templates (copy-paste)
+- utc aeg
+- filter Customerile
+- Expired nupp ekslik: tahab vajutada
+- kui on active, siis ära lase enam litsentsi tüüpi muuta
+
+- expiration date ja state peavad automaatelt muutuma
+- tarneinsener
+- expiration nearing - saada meeldetuletus cyberile, kes kinnitab
+
+- Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                    
+- Kasutuseta authorised users meetodid profileLicense.js failis                             
+- Meili sisu peab olema õige taandega (ehk body peab olema html)                     
+- Teavitus (vb pop-up) et meil on saadetud                        
