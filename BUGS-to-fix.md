@@ -18,7 +18,7 @@ Viimasest kohtumisest kliendiga:
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab
 
-- Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                    
+- Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
 - Kasutuseta authorised users meetodid profileLicense.js failis                             
 - Meili sisu peab olema õige taandega (ehk body peab olema html)                     
 - Teavitus (vb pop-up) et meil on saadetud                        
