@@ -13,4 +13,4 @@
 
 [Project summary](https://github.com/alajal/license-management/wiki/Project-summary)                                  
 
-[BUGS](https://github.com/alajal/license-management/wiki/BUGS-to-fix)
+[BUGS to fix](https://github.com/alajal/license-management/wiki/BUGS-to-fix)
