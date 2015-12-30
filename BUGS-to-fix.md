@@ -5,9 +5,9 @@ Viimasest kohtumisest kliendiga:
 - näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule. 
 - kontaktisik kliendi kohta 
 - Meili vaatamine
-- Customer -> Product -> License -> Email
+- <strike> Customer -> Product -> License -> Email</strike>
 - Meili template'i küljes ka subject võiks olla
-- Resonse meili saatmise peale (nt paariks sekundiks, nagu gmailis)
+- Response meili saatmise peale (nt paariks sekundiks, nagu gmailis)
 - CRUD ops for meil templates (copy-paste)
 - utc aeg
 - filter Customerile
