@@ -1,12 +1,12 @@
 Viimasest kohtumisest kliendiga:
 - uued litsentsid ülevalpool
-- 1 etapp: <strike> prefill fields </strike> + change nupu nimi (from Choose) - **Anu tegeleb**
+- 1 etapp: <strike> prefill fields </strike> + change nupu nimi (from Choose)                       
 - Protsessi parandus: kohe meili saatmine, kogu info olemas.
 - näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule. 
 - kontaktisik kliendi kohta 
 - Meili vaatamine
 - <strike> Customer -> Product -> License -> Email </strike>
-- <strike> Meili template'i küljes ka subject võiks olla </strike
+- <strike> Meili template'i küljes ka subject võiks olla </strike>
 - Response meili saatmise peale (nt paariks sekundiks, nagu gmailis)
 - CRUD ops for meil templates (copy-paste)
 - utc aeg
