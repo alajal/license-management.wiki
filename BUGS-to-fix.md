@@ -1,6 +1,6 @@
 Viimasest kohtumisest kliendiga:
 - uued litsentsid ülevalpool
-- 1 etapp: <strike> prefill fields </strike> + change nupu nimi (from Choose)                       
+- 1 etapp: <strike> prefill fields </strike> + change nupu nimi (from Choose), teha üks nupp ainult                               
 - Protsessi parandus: kohe meili saatmine, kogu info olemas.
 - näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule. 
 - kontaktisik kliendi kohta 
