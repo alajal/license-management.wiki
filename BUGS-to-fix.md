@@ -23,5 +23,5 @@ Viimasest kohtumisest kliendiga:
 - Meili sisu peab olema õige taandega (ehk body peab olema html)                     
 - Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta              
 - toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.                                       
-- transaction                
+- <strike>transactions</strike>                
 - foreign keys on puudu osadel andmebaasi tabelitel        
