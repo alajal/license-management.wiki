@@ -20,7 +20,7 @@ Viimasest kohtumisest kliendiga:
 
 - Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
 - <strike> Kasutuseta authorised users meetodid profileLicense.js failis </strike>                             
-- <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada taandega**</strike>                    
+- <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada htmlis**</strike>                    
 - Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta              
 - toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.                                       
 - <strike>transactions</strike>                
