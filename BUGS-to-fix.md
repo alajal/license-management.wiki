@@ -26,4 +26,5 @@ Viimasest kohtumisest kliendiga:
 - <strike>transactions</strike>                
 - foreign keys on puudu osadel andmebaasi tabelitel        
 - <strike>andmebaasi asukoha valik</strike>                               
-- menüü kaob ära kui rakendust mobiilis või tabletis vaadata    
+- menüü kaob ära kui rakendust mobiilis või tabletis vaadata            
+- deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js
