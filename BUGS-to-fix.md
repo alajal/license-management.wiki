@@ -25,3 +25,4 @@ Viimasest kohtumisest kliendiga:
 - toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.                                       
 - <strike>transactions</strike>                
 - foreign keys on puudu osadel andmebaasi tabelitel        
+- <strike>andmebaasi asukoha valik</strike>
