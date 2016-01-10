@@ -2,7 +2,7 @@ Viimasest kohtumisest kliendiga:
 - <strike>uued litsentsid ülevalpool</strike>
 - 1 etapp: <strike> prefill fields </strike> + change nupu nimi (from Choose), teha üks nupp ainult                               
 - <strike> Protsessi parandus: kohe meili saatmine, kogu info olemas </strike>
-- näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule. 
+- <strike>näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule.</strike> 
 - kontaktisik kliendi kohta 
 - Meili vaatamine
 - <strike> Customer -> Product -> License -> Email </strike>
