@@ -8,7 +8,7 @@ Viimasest kohtumisest kliendiga:
 - <strike> Customer -> Product -> License -> Email </strike>
 - <strike> Meili template'i küljes ka subject võiks olla </strike>
 - <strike> Response meili saatmise peale (nt paariks sekundiks, nagu gmailis) </strike>
-- CRUD ops for meil templates (copy-paste) -** tegemisel**
+- CRUD ops for meil templates (copy-paste) - ** tegemisel**
 - utc aeg andmebaasi - brauser peab tõlgendama õiget aega   
 - filter Customerile
 - Expired nupp ekslik: tahab vajutada
