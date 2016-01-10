@@ -9,15 +9,13 @@ Viimasest kohtumisest kliendiga:
 - <strike> Meili template'i küljes ka subject võiks olla </strike>
 - <strike> Response meili saatmise peale (nt paariks sekundiks, nagu gmailis) </strike>
 - CRUD ops for meil templates (copy-paste)
-- utc aeg
+- utc aeg andmebaasi - brauser peab tõlgendama õiget aega   
 - filter Customerile
 - Expired nupp ekslik: tahab vajutada
-- kui on active, siis ära lase enam litsentsi tüüpi muuta
-
+- kui on active, siis ära lase enam litsentsi tüüpi muuta                                                
 - expiration date ja state peavad automaatelt muutuma
 - tarneinsener
-- expiration nearing - saada meeldetuletus cyberile, kes kinnitab
-
+- expiration nearing - saada meeldetuletus cyberile, kes kinnitab                                            
 - Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
 - <strike> Kasutuseta authorised users meetodid profileLicense.js failis </strike>                             
 - <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada htmlis**</strike>                    
@@ -27,4 +25,7 @@ Viimasest kohtumisest kliendiga:
 - foreign keys on puudu osadel andmebaasi tabelitel        
 - <strike>andmebaasi asukoha valik</strike>                               
 - menüü kaob ära kui rakendust mobiilis või tabletis vaadata            
-- deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js
+- deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js              
+- logod lisada                                         
+- toote vaatamise lehekülje nupud ja välimus korrektsemaks teha (ehk kaotada lingile viitav must kriips, kui kasutjaa liigub hiirega toote nime peale)                                  
+- teha litsentsi juurde ajalugu, mis näitab mis pealkirjaga meilid on saadetud             
