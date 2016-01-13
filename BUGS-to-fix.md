@@ -4,7 +4,6 @@ Viimasest kohtumisest kliendiga:
 - <strike> Protsessi parandus: kohe meili saatmine, kogu info olemas </strike>
 - <strike>näita, mis kiri välja läheks. Siis saada nii Danile kui ka kontaktisikule.</strike> 
 - kontaktisik kliendi kohta 
-- Meili vaatamine
 - <strike> Customer -> Product -> License -> Email </strike>
 - <strike> Meili template'i küljes ka subject võiks olla </strike>
 - <strike> Response meili saatmise peale (nt paariks sekundiks, nagu gmailis) </strike>
