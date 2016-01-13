@@ -20,7 +20,7 @@ Viimasest kohtumisest kliendiga:
 - <strike> Kasutuseta authorised users meetodid profileLicense.js failis </strike>                             
 - <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada htmlis**</strike>                    
 - <strike> Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta</strike>
-- toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.                                       
+- <strike>toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.</strike>
 - <strike>transactions</strike>                
 - foreign keys on puudu osadel andmebaasi tabelitel        
 - <strike>andmebaasi asukoha valik</strike>                               
