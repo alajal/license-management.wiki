@@ -10,8 +10,8 @@ Viimasest kohtumisest kliendiga:
 - <strike>CRUD ops for meil templates (copy-paste)</strike> 
 - utc aeg andmebaasi - brauser peab tõlgendama õiget aega   
 - <strike>filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile</strike>    
-- Expired nupp ekslik: tahab vajutada - **tegelen**
-- kui on active, siis ära lase enam litsentsi tüüpi muuta                                                
+- <strike>Expired nupp ekslik: tahab vajutada</strike> 
+- kui on active, siis ära lase enam litsentsi tüüpi muuta - **tegelen**                                               
 - expiration date ja state peavad automaatelt muutuma
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab                                            
