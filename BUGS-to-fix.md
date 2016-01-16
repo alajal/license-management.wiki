@@ -9,7 +9,7 @@ Viimasest kohtumisest kliendiga:
 - <strike> Response meili saatmise peale (nt paariks sekundiks, nagu gmailis) </strike>
 - <strike>CRUD ops for meil templates (copy-paste)</strike> 
 - utc aeg andmebaasi - brauser peab tõlgendama õiget aega   
-- filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile   
+- filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile - **tegemisel**  
 - Expired nupp ekslik: tahab vajutada
 - kui on active, siis ära lase enam litsentsi tüüpi muuta                                                
 - expiration date ja state peavad automaatelt muutuma
