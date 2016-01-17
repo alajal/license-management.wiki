@@ -11,7 +11,7 @@ Viimasest kohtumisest kliendiga:
 - utc aeg andmebaasi - brauser peab tõlgendama õiget aega   
 - <strike>filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile</strike>    
 - <strike>Expired nupp ekslik: tahab vajutada</strike> 
-- kui on active, siis ära lase enam litsentsi tüüpi muuta - **tegelen**                                               
+- <strike>kui on active, siis ära lase enam litsentsi tüüpi muuta</strike>                                                
 - expiration date ja state peavad automaatelt muutuma
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab                                            
@@ -28,4 +28,4 @@ Viimasest kohtumisest kliendiga:
 - logod lisada                                         
 - toote vaatamise lehekülje nupud ja välimus korrektsemaks teha (ehk kaotada lingile viitav must kriips, kui kasutjaa liigub hiirega toote nime peale)                                  
 - teha litsentsi juurde ajalugu, mis näitab mis pealkirjaga meilid on saadetud              
-- kui license state muuta peale active'it kas expiration nearing või terminated, siis valid till ja valid from kaob ära, mis ei tohiks ära kaduda           
+- kui license state muuta peale active'it kas expiration nearing või terminated, siis valid till ja valid from kaob ära, mis ei tohiks ära kaduda - **tegelen**             
