@@ -27,4 +27,5 @@ Viimasest kohtumisest kliendiga:
 - deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js              
 - logod lisada                                         
 - toote vaatamise lehekülje nupud ja välimus korrektsemaks teha (ehk kaotada lingile viitav must kriips, kui kasutjaa liigub hiirega toote nime peale)                                  
-- teha litsentsi juurde ajalugu, mis näitab mis pealkirjaga meilid on saadetud             
+- teha litsentsi juurde ajalugu, mis näitab mis pealkirjaga meilid on saadetud              
+- kui license state muuta peale active'it kas expiration nearing või terminated, siis valid till ja valid from kaob ära, mis ei tohiks ära kaduda           
