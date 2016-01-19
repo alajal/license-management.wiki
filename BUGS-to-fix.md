@@ -8,11 +8,11 @@ Viimasest kohtumisest kliendiga:
 - <strike> Meili template'i küljes ka subject võiks olla </strike>
 - <strike> Response meili saatmise peale (nt paariks sekundiks, nagu gmailis) </strike>
 - <strike>CRUD ops for meil templates (copy-paste)</strike> 
-- utc aeg andmebaasi - brauser peab tõlgendama õiget aega - **tegelen**   
+- <strike>utc aeg andmebaasi - brauser peab tõlgendama õiget aega</strike>   
 - <strike>filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile</strike>    
 - <strike>Expired nupp ekslik: tahab vajutada</strike> 
 - <strike>kui on active, siis ära lase enam litsentsi tüüpi muuta</strike>                                                
-- expiration date ja state peavad automaatelt muutuma
+- expiration date ja state peavad automaatelt muutuma - **tegelen**
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab                                            
 - Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
