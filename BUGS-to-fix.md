@@ -24,7 +24,7 @@ Viimasest kohtumisest kliendiga:
 - kontrolli kas foreign keys on olemas kõikidel tabelitel, millel pean olema            
 - <strike>andmebaasi asukoha valik</strike>                               
 - <strike>menüü kaob ära kui rakendust mobiilis või tabletis vaadata</strike>
-- deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js              
+- deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js   - tegelen            
 - logod lisada                                         
 - toote vaatamise lehekülje nupud ja välimus korrektsemaks teha (ehk kaotada lingile viitav must kriips, kui kasutjaa liigub hiirega toote nime peale)                                  
 - teha litsentsi juurde ajalugu, mis näitab mis pealkirjaga meilid on saadetud              
