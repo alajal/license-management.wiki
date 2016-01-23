@@ -12,7 +12,7 @@ Viimasest kohtumisest kliendiga:
 - <strike>filter Customerile - customeri litsentside all kuvatakse kõiki litsentse, mis isegi ei kuulu sellele customerile</strike>    
 - <strike>Expired nupp ekslik: tahab vajutada</strike> 
 - <strike>kui on active, siis ära lase enam litsentsi tüüpi muuta</strike>                                                
-- expiration date ja state peavad automaatelt muutuma - **tegelen**
+- <strike>expiration date ja state peavad automaatelt muutuma</strike>
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab                                            
 - Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
