@@ -15,7 +15,7 @@ Viimasest kohtumisest kliendiga:
 - <strike>expiration date ja state peavad automaatelt muutuma</strike>
 - tarneinsener
 - expiration nearing - saada meeldetuletus cyberile, kes kinnitab - **tegelen**                                            
-- Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud                                        
+- <strike>Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud</strike>                                        
 - <strike> Kasutuseta authorised users meetodid profileLicense.js failis </strike>                             
 - <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada htmlis**</strike>                    
 - <strike> Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta</strike>
