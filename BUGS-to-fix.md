@@ -21,7 +21,7 @@ Viimasest kohtumisest kliendiga:
 - <strike> Contact personi kustutamiseks on vaja refreshida lehte - seda peaks saama teha ilma refreshimiseta</strike>
 - <strike>toote kustutamine ei tööta - http://imgur.com/Wet88lI   Kustutan ära, ega notificationit näitab ikka, mida ei tohiks näidata ja lehe refreshimisel on see toode ikka alles.</strike>
 - <strike>transactions</strike>                
-- kontrolli kas foreign keys on olemas kõikidel tabelitel, millel pean olema            
+- <strike>kontrolli kas foreign keys on olemas kõikidel tabelitel, millel pean olema</strike>            
 - <strike>andmebaasi asukoha valik</strike>                               
 - <strike>menüü kaob ära kui rakendust mobiilis või tabletis vaadata</strike>
 - <strike>deliveryNotification meili saatmine korda teha, võtta eeskujuks addLicense.js</strike>            
