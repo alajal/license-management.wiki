@@ -14,7 +14,7 @@ Viimasest kohtumisest kliendiga:
 - <strike>kui on active, siis ära lase enam litsentsi tüüpi muuta</strike>                                                
 - <strike>expiration date ja state peavad automaatelt muutuma</strike>
 - tarneinsener
-- expiration nearing - saada meeldetuletus cyberile, kes kinnitab - **tegelen**                                            
+- <strike>expiration nearing - saada meeldetuletus cyberile, kes kinnitab</strike>                                            
 - <strike>Litsentsi loomisel peab olema täidetud customeri ja producti väli, vastasel juhul anda errorit, et väljad pole täidetud</strike>                                        
 - <strike> Kasutuseta authorised users meetodid profileLicense.js failis </strike>                             
 - <strike>Meili sisu peab olema õige taandega (ehk body peab olema html) - **mailbody tuleb kirjutada htmlis**</strike>                    
