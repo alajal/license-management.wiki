@@ -1,5 +1,4 @@
 ## Iteration 1
-[Courses.cs.ut.ee](https://courses.cs.ut.ee/2017/tvp/fall/Main/First-iteration)
 * [Project Plan](https://github.com/alajal/license-management/wiki/Project-plan)
 
 * [Functional Requirements](https://github.com/alajal/license-management/wiki/Functional-requirements)
